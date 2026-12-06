@@ -5,6 +5,7 @@ import type { Certificate } from "@/types";
  * The first entries are shown before "Show all". Previews live in public/images/certificates.
  */
 export const certificates: Certificate[] = [
+  { id: "kshrd-advanced-course", title: "14th Generation Advanced Course: AI Engineering & Cybersecurity (630 hours)", issuer: "Korea Software HRD Center (KSHRD)", date: "2026-12-03", kind: "completion", category: "software", width: 1400, height: 1001, skills: ["Local LLMs", "Ollama", "vLLM", "Retrieval-Augmented Generation (RAG)", "Web Application Security", "Vulnerability Assessment", "Penetration Testing"] },
   { id: "ant-penetration-testing", title: "Penetration Testing", issuer: "ANT Technology Training Center", date: "2026-08-22", kind: "completion", category: "security", width: 1170, height: 826, skills: ["Penetration Testing"] },
   { id: "thinkcyber-zx301", title: "Penetration Testing (ZX301)", issuer: "ThinkCyber India", date: "2026-05-04", kind: "completion", category: "security", width: 1400, height: 990, skills: ["Penetration Testing"] },
   { id: "cisco-junior-cybersecurity-analyst", title: "Junior Cybersecurity Analyst Career Path", issuer: "Cisco Networking Academy", date: "2025-09-29", kind: "completion", category: "security", width: 1400, height: 1083, skills: ["Vulnerability Assessment"] },
