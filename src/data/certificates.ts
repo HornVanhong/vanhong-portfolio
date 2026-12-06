@@ -20,6 +20,6 @@ export const certificates: Certificate[] = [
   { id: "cisco-learn-a-thon", title: "Learn-A-Thon 2025", issuer: "Cisco Networking Academy", date: "2025-10-24", kind: "award", category: "networking", width: 1400, height: 949, skills: [] },
   { id: "cisco-ccna-itn", title: "CCNAv7: Introduction to Networks", issuer: "Cisco Networking Academy", date: "2023-08-31", kind: "completion", category: "networking", width: 1400, height: 949, skills: ["Networking Fundamentals"] },
   { id: "kshrd-coding-challenge-participation", title: "Coding Challenge 2026: HRD Community Platform", issuer: "Korea Software HRD Center (KSHRD)", date: "2026-05-12", kind: "participation", category: "software", width: 1280, height: 911, skills: [] },
-  { id: "instinct-flutter", title: "Flutter 2", issuer: "Instinct Institute", date: "2023-05-21", kind: "completion", category: "software", width: 989, height: 1400, skills: [] },
+  { id: "instinct-flutter", title: "Flutter 2", issuer: "Instinct Institute", date: "2023-05-21", kind: "completion", category: "software", width: 989, height: 1400, skills: ["Flutter"] },
   { id: "hallym-video-editing", title: "ICT – Video Editing Course (18 hours)", issuer: "IGSR at Hallym University and World Together", date: "2025-08-03", kind: "completion", category: "other", width: 1024, height: 716, skills: [] },
 ];

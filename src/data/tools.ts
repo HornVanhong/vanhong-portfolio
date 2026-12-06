@@ -21,6 +21,7 @@ export const toolIcons: Record<string, string> = {
   "React": "/images/tools/react.webp",
   "Next.js": "/images/tools/nextjs.webp",
   "Tailwind CSS": "/images/tools/tailwind.webp",
+  "Flutter": "/images/tools/flutter.webp",
   "Java": "/images/tools/java.webp",
   "Spring Boot": "/images/tools/spring-boot.webp",
   "PostgreSQL": "/images/tools/postgresql.webp",
