@@ -17,7 +17,15 @@ export async function generateMetadata({ params }: PageProps<"/[lang]">): Promis
   const { lang } = await params;
   if (!isLocale(lang)) return {};
   const { meta } = getDictionary(lang);
-  return pageMetadata(lang, "", meta.title, meta.description);
+  // English home: the text people see when the site's address is shared.
+  const social = lang === "en"
+    ? {
+        title: "VH//SECURITY | Horn Vanhong",
+        description: "Cybersecurity Student & Software Developer. Securing Digital Systems. Building Intelligent Solutions.",
+        twitterDescription: "Cybersecurity Student & Software Developer.",
+      }
+    : undefined;
+  return pageMetadata(lang, "", meta.title, meta.description, social);
 }
 
 export default async function HomePage({ params }: PageProps<"/[lang]">) {
