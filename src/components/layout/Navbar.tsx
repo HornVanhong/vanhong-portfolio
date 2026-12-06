@@ -80,9 +80,12 @@ export function Navbar({ lang, path, common, t }: Props) {
           )}
           <SoundToggle on={common.soundOn} off={common.soundOff} />
           <EnterWorldButton lang={lang} compact className="btn-neon min-h-10 px-3" />
-          <LanguageSwitch lang={lang} path={path} label={common.language} section={path === "" ? active : null} />
+          {/* On phones the language choice lives in the menu drawer instead. */}
+          <div className="hidden md:block">
+            <LanguageSwitch lang={lang} path={path} label={common.language} section={path === "" ? active : null} />
+          </div>
           <CvPreview common={common} className="btn-neon hidden min-h-10 md:inline-flex" iconSize={15} />
-          <MobileMenu lang={lang} active={active} common={common} t={t} />
+          <MobileMenu lang={lang} path={path} active={active} common={common} t={t} />
         </div>
       </div>
       <ScrollProgress />

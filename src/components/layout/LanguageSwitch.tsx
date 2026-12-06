@@ -2,11 +2,15 @@ import Link from "next/link";
 import { cn, localePath } from "@/lib/utils";
 import { LOCALES, type Locale } from "@/types";
 
-const labels: Record<Locale, { short: string; name: string }> = {
+export const languageLabels: Record<Locale, { short: string; name: string }> = {
   en: { short: "EN", name: "English" },
   km: { short: "KH", name: "ភាសាខ្មែរ" },
   ko: { short: "KR", name: "한국어" },
 };
+
+/** Same page in another language, keeping the current section in view. */
+export const languageHref = (l: Locale, path: string, section: string | null) =>
+  localePath(l, path) + (section && section !== "home" ? `#${section}` : "");
 
 interface Props {
   lang: Locale;
@@ -23,16 +27,16 @@ export function LanguageSwitch({ lang, path, label, section }: Props) {
         // Client-side navigation: no page reload. <HtmlLang> updates <html lang>.
         <Link
           key={l}
-          href={localePath(l, path) + (section && section !== "home" ? `#${section}` : "")}
+          href={languageHref(l, path, section)}
           scroll={!!section && section !== "home"}
           lang={l}
           hrefLang={l}
           data-sound-click="glitch"
-          aria-label={`${labels[l].short} – ${labels[l].name}`}
+          aria-label={`${languageLabels[l].short} – ${languageLabels[l].name}`}
           aria-current={l === lang ? "true" : undefined}
           className={cn("grid h-10 min-w-9 sm:min-w-10 place-items-center", l === lang ? "bg-neon/15 text-neon" : "text-dim hover:text-ink")}
         >
-          {labels[l].short}
+          {languageLabels[l].short}
         </Link>
       ))}
     </nav>
