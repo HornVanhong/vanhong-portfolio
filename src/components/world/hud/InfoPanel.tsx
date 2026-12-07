@@ -7,7 +7,7 @@ import { certificates } from "@/data/certificates";
 import { education } from "@/data/education";
 import { experience } from "@/data/experience";
 import { profile } from "@/data/profile";
-import { projects } from "@/data/projects";
+import { projects, projectTech } from "@/data/projects";
 import { skillCategories } from "@/data/skills";
 import { FacebookIcon, GithubIcon, LinkedinIcon, TelegramIcon, YoutubeIcon } from "@/components/ui/BrandIcons";
 import { ToolIcon } from "@/components/ui/ToolIcon";
@@ -161,7 +161,7 @@ function Content({ id, lang, t, hero, newTab, pending, onSection }: Props) {
     case "skill": {
       const node = SKILL_NODES.find((n) => n.key === item.ref)!;
       const tags: readonly string[] = node.tags;
-      const related = projects.filter((p) => p.stack.some((s) => tags.includes(s)));
+      const related = projects.filter((p) => projectTech(p).some((s) => tags.includes(s)));
       const certs = certificates.filter((c) => c.skills.some((s) => tags.includes(s)) || CERT_KEYWORDS[node.key]?.test(c.title));
       return (
         <>

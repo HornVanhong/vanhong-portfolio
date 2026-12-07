@@ -32,9 +32,35 @@ export type ProjectFilter = (typeof PROJECT_FILTERS)[number];
 
 export type ProjectArtName = "recon" | "scanner" | "classroom";
 
+/** Long-form detail-page content. Projects without one show only the flow. */
+export interface ProjectCaseStudy {
+  tagline: Localized;
+  problem: Localized;
+  /** Where the project was built, e.g. a final project and team size. */
+  context?: Localized;
+  /** Heading for `roles`: features per user role (default) or per interface. */
+  rolesKind?: "roles" | "interfaces";
+  /** Feature groups, by user role or by interface. */
+  roles: { title: Localized; features: Localized[] }[];
+  /** A guiding principle and the components that enforce it. */
+  architecture?: { principle: Localized; steps: ProjectPoint[] };
+  technical: ProjectPoint[];
+  /** Safety layers, shown numbered in order. */
+  guardrails?: ProjectPoint[];
+  /** Full stack by area. Skill links count these as well as `stack`. */
+  stackGroups?: { title: Localized; items: string[] }[];
+  mentors: string[];
+}
+
+export interface ProjectPoint {
+  title: Localized;
+  body: Localized;
+}
+
 export interface Project {
   slug: string;
   title: string;
+  caseStudy?: ProjectCaseStudy;
   category: Localized;
   filters: ProjectFilter[];
   description: Localized;

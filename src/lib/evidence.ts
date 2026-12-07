@@ -1,7 +1,7 @@
 import { certificates } from "@/data/certificates";
 import { education } from "@/data/education";
 import { experience } from "@/data/experience";
-import { projects } from "@/data/projects";
+import { projects, projectTech } from "@/data/projects";
 import { localePath, sectionHref } from "@/lib/utils";
 import type { Locale } from "@/types";
 
@@ -15,7 +15,7 @@ export interface Evidence {
 export function evidenceFor(skill: string, lang: Locale): Evidence[] {
   return [
     ...projects
-      .filter((p) => p.stack.includes(skill))
+      .filter((p) => projectTech(p).includes(skill))
       .map((p) => ({ kind: "project" as const, label: p.title, href: localePath(lang, `/projects/${p.slug}`) })),
     ...education
       .filter((e) => e.skills.includes(skill))
