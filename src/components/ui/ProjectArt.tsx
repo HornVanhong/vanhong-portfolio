@@ -72,7 +72,38 @@ function Classroom() {
   );
 }
 
-const art = { recon: Recon, scanner: Scanner, classroom: Classroom };
+function Booking() {
+  const tables = [
+    { x: 118, y: 84, w: 68, h: 42, seats: 2, active: true },
+    { x: 226, y: 84, w: 86, h: 42, seats: 4, active: false },
+    { x: 352, y: 84, w: 86, h: 42, seats: 4, active: true },
+    { x: 478, y: 84, w: 68, h: 42, seats: 2, active: false },
+    { x: 118, y: 170, w: 96, h: 48, seats: 6, active: true },
+    { x: 254, y: 170, w: 132, h: 48, seats: 8, active: false },
+    { x: 426, y: 170, w: 120, h: 48, seats: 6, active: true },
+  ];
+  return (
+    <>
+      <rect x="64" y="42" width="512" height="214" fill="none" stroke="#174b34" strokeDasharray="3 5" />
+      {tables.map((t) => (
+        <g key={`${t.x}-${t.y}`}>
+          <rect x={t.x} y={t.y} width={t.w} height={t.h} fill={t.active ? "#174b34" : "#050807"} stroke={t.active ? "#00ff88" : "#2a6b4c"} />
+          <text x={t.x + t.w / 2} y={t.y + t.h / 2 + 4} textAnchor="middle" fill={t.active ? "#e8f5ed" : "#8a9c90"} {...mono}>
+            {`${t.seats}P`}
+          </text>
+        </g>
+      ))}
+      {["SEARCH", "SLOT", "LOCK", "CONFIRM"].map((step, i) => (
+        <g key={step}>
+          <rect x={74 + i * 126} y="294" width="112" height="28" fill={i === 2 ? "#174b34" : "none"} stroke={i === 2 ? "#00f0ff" : "#174b34"} />
+          <text x={130 + i * 126} y="312" textAnchor="middle" fill={i === 2 ? "#e8f5ed" : "#8a9c90"} {...mono}>{step}</text>
+        </g>
+      ))}
+    </>
+  );
+}
+
+const art = { recon: Recon, scanner: Scanner, classroom: Classroom, booking: Booking };
 
 export function ProjectArt({ name, label }: { name: ProjectArtName; label: string }) {
   const Art = art[name];

@@ -326,6 +326,156 @@ export const projects: Project[] = [
     github: null,
     demo: null,
   },
+  {
+    slug: "restaurant-booking",
+    title: "Restaurant Booking Platform",
+    category: {
+      en: "Multi-Restaurant Table Reservation Platform",
+      km: "វេទិកាកក់តុភោជនីយដ្ឋានច្រើនហាង",
+      ko: "다중 레스토랑 테이블 예약 플랫폼",
+    },
+    filters: ["web"],
+    description: {
+      en: "A bilingual (English and Khmer) multi-restaurant table reservation platform built for Cambodia. Diners search venues by city, cuisine, or party size and book tables without online payment, while owners manage hours, tables, menus, walk-ins, analytics, and Telegram alerts, and administrators moderate the platform.",
+      km: "វេទិកាកក់តុភោជនីយដ្ឋានច្រើនហាងជាពីរភាសា (អង់គ្លេស និងខ្មែរ) សម្រាប់ប្រទេសកម្ពុជា។ អតិថិជនស្វែងរកហាងតាមខេត្ត/ក្រុង ប្រភេទម្ហូប ឬចំនួនភ្ញៀវ និងកក់តុដោយមិនចាំបាច់បង់ប្រាក់តាមអនឡាញ ខណៈម្ចាស់ហាងគ្រប់គ្រងម៉ោងបើក តុ មុខម្ហូប ការវិភាគ និងការជូនដំណឹង Telegram ហើយអ្នកគ្រប់គ្រងត្រួតពិនិត្យវេទិកាទាំងមូល។",
+      ko: "캄보디아를 위한 영어·크메르어 다중 레스토랑 테이블 예약 플랫폼입니다. 고객은 지역, 요리, 인원수별로 매장을 검색해 온라인 결제 없이 예약할 수 있으며, 점주는 영업시간·테이블·메뉴·분석·텔레그램 알림을 관리하고, 관리자는 매장과 계정을 승인·감독합니다.",
+    },
+    stack: ["Next.js", "TypeScript", "Tailwind CSS", "Spring Boot", "Java", "PostgreSQL", "Docker", "REST APIs"],
+    highlights: [
+      { en: "Concurrency-Safe Booking", km: "ការកក់តុសុវត្ថិភាពក្រោមសំណើព្រមគ្នា", ko: "동시성 안전 테이블 배정" },
+      { en: "Bilingual EN / KM UI", km: "ចំណុចប្រទាក់អង់គ្លេស និងខ្មែរ", ko: "영어·크메르어 이중 언어 UI" },
+      { en: "Role-Based Security", km: "សន្តិសុខតាមតួនាទី", ko: "역할 기반 보안 및 감사" },
+      { en: "Telegram Booking Alerts", km: "ការជូនដំណឹងការកក់តាម Telegram", ko: "텔레그램 예약 알림" },
+    ],
+    flow: [
+      { en: "Search approved restaurants by keyword, Cambodian province or city, cuisine, and party size", km: "ស្វែងរកភោជនីយដ្ឋានដែលបានអនុម័តតាមពាក្យគន្លឹះ ខេត្ត/ក្រុង ប្រភេទម្ហូប និងចំនួនភ្ញៀវ", ko: "키워드, 캄보디아 지역, 요리, 인원수로 승인된 레스토랑 검색" },
+      { en: "Select a date and party size to view live time-zone-aware availability slots", km: "ជ្រើសកាលបរិច្ឆេទ និងចំនួនភ្ញៀវ ដើម្បីមើលម៉ោងទំនេរជាក់ស្តែងតាមតំបន់ពេលវេលា", ko: "날짜와 인원을 선택해 시간대 기준 실시간 예약 가능 슬롯 확인" },
+      { en: "Confirm the booking with idempotent submission and automatic smallest-fitting table assignment", km: "បញ្ជាក់ការកក់ដោយសុវត្ថិភាពពីការផ្ញើស្ទួន និងការចាត់តុតូចបំផុតដែលសមស្របដោយស្វ័យប្រវត្តិ", ko: "멱등성 키와 자동 최소 적합 테이블 배정으로 예약 확정" },
+      { en: "Owners manage tables, hours, menus, walk-in bookings, analytics, and Telegram alerts", km: "ម្ចាស់ហាងគ្រប់គ្រងតុ ម៉ោងបើក មុខម្ហូប ការកក់ផ្ទាល់ ការវិភាគ និងការជូនដំណឹង Telegram", ko: "점주가 테이블·영업시간·메뉴·현장 예약·분석·텔레그램 알림 관리" },
+      { en: "Administrators review venues, manage accounts, and monitor reservations and audit logs", km: "អ្នកគ្រប់គ្រងពិនិត្យអនុម័តហាង គ្រប់គ្រងគណនី និងតាមដានការកក់ និងកំណត់ត្រាសវនកម្ម", ko: "관리자가 매장 심사, 계정 관리, 전체 예약 및 감사 로그 모니터링" },
+    ],
+    note: null,
+    caseStudy: {
+      tagline: {
+        en: "Discover restaurants across Cambodia. Reserve a table with zero double-booking.",
+        km: "ស្វែងរកភោជនីយដ្ឋានទូទាំងកម្ពុជា។ កក់តុដោយគ្មានការកក់ជាន់គ្នា។",
+        ko: "캄보디아 전역의 레스토랑을 찾고, 중복 예약 없이 테이블을 예약하세요.",
+      },
+      problem: {
+        en: "Table reservations often rely on phone calls or chat messages, making availability hard to verify and creating double-bookings during peak dining hours. This platform pairs a fast bilingual discovery and booking experience for diners with full operational tools for restaurant owners and strict server-side invariants so two guests can never claim the same table.",
+        km: "ការកក់តុភាគច្រើនពឹងផ្អែកលើការហៅទូរស័ព្ទ ឬសារជជែក ដែលពិបាកផ្ទៀងផ្ទាត់ម៉ោងទំនេរ និងងាយកើតមានការកក់ជាន់គ្នាក្នុងម៉ោងមមាញឹក។ វេទិកានេះភ្ជាប់បទពិសោធន៍ស្វែងរក និងកក់តុជាពីរភាសាសម្រាប់អតិថិជន ជាមួយឧបករណ៍គ្រប់គ្រងពេញលេញសម្រាប់ម្ចាស់ហាង និងការការពារនៅលើ server ដើម្បីកុំឱ្យភ្ញៀវពីរក្រុមកក់តុតែមួយជាន់គ្នា។",
+        ko: "전화나 메신저에 의존하는 테이블 예약은 빈자리 확인이 번거롭고 피크 시간대 중복 예약으로 이어지기 쉽습니다. 이 플랫폼은 고객용 이중 언어 검색·예약 경험과 점주·관리자용 운영 도구를 결합하고, 서버·데이터베이스 계층에서 동시 예약 충돌을 원천 차단합니다.",
+      },
+      roles: [
+        {
+          title: { en: "For Diners", km: "សម្រាប់អតិថិជន", ko: "고객용" },
+          features: [
+            { en: "Filter restaurants by keyword, 25 Cambodian cities/provinces, cuisine, price tier, and party size", km: "ស្វែងរកភោជនីយដ្ឋានតាមពាក្យគន្លឹះ ខេត្ត/ក្រុងទាំង ២៥ ប្រភេទម្ហូប កម្រិតតម្លៃ និងចំនួនភ្ញៀវ", ko: "키워드, 캄보디아 25개 지역, 요리, 가격대, 인원수별 레스토랑 검색" },
+            { en: "View live open/closed status, menus, photos, hours, and map directions links", km: "មើលស្ថានភាពបើក/បិទ មុខម្ហូប រូបភាព ម៉ោងបើក និងតំណផែនទីនាំផ្លូវ", ko: "실시간 영업 상태, 메뉴, 사진, 영업시간, 길찾기 링크 확인" },
+            { en: "Browse real-time candidate slots and reserve tables without upfront online payment", km: "ពិនិត្យម៉ោងទំនេរជាក់ស្តែង និងកក់តុដោយមិនចាំបាច់បង់ប្រាក់ជាមុន", ko: "실시간 예약 가능 시간 조회 및 선결제 없는 간편 테이블 예약" },
+            { en: "Track upcoming and past reservations and cancel within the restaurant's cutoff window", km: "តាមដានការកក់បច្ចុប្បន្ន និងអតីតកាល ព្រមទាំងបោះបង់មុនម៉ោងកំណត់", ko: "예약 내역 조회 및 매장 마감 시간 내 온라인 취소" },
+            { en: "Switch seamlessly between English and Khmer across every route", km: "ប្តូរភាសារវាងអង់គ្លេស និងខ្មែរបានយ៉ាងរលូនលើគ្រប់ទំព័រ", ko: "모든 화면에서 영어·크메르어 즉시 전환" },
+          ],
+        },
+        {
+          title: { en: "For Restaurant Owners", km: "សម្រាប់ម្ចាស់ហាង", ko: "점주용" },
+          features: [
+            { en: "Create venues, follow the setup checklist, and submit listings for admin approval", km: "បង្កើតហាង តាមដានបញ្ជីត្រួតពិនិត្យ និងដាក់ស្នើសុំការអនុម័ត", ko: "매장 등록, 설정 체크리스트 확인 및 관리자 승인 요청" },
+            { en: "Configure weekly opening hours (including overnight intervals) and date exceptions", km: "កំណត់ម៉ោងបើកប្រចាំសប្តាហ៍ (រួមទាំងម៉ោងឆ្លងថ្ងៃ) និងថ្ងៃឈប់សម្រាកពិសេស", ko: "주간 영업시간(자정 이후 영업 포함) 및 예외 휴무일 설정" },
+            { en: "Manage dining tables, capacity bounds, slot intervals, duration, buffers, and cancellation cutoffs", km: "គ្រប់គ្រងតុ ចំនួនភ្ញៀវ រយៈពេលកក់ ម៉ោងចន្លោះ និងពេលកំណត់បោះបង់", ko: "테이블 정원, 슬롯 간격, 이용 시간, 버퍼, 취소 마감 규칙 설정" },
+            { en: "Manage photos and categorized menus, plus record walk-in bookings and update reservation statuses", km: "គ្រប់គ្រងរូបភាព មុខម្ហូប កត់ត្រាភ្ញៀវ walk-in និងបច្ចុប្បន្នភាពស្ថានភាពកក់", ko: "사진·메뉴 관리, 워크인 예약 등록 및 예약 상태(완료·취소·노쇼) 처리" },
+            { en: "Review date-range booking analytics and connect up to 3 Telegram chats for instant alerts", km: "ពិនិត្យស្ថិតិការកក់តាមកាលបរិច្ឆេទ និងភ្ជាប់ Telegram រហូតដល់ ៣ ក្រុម/ឆាត", ko: "기간별 예약 통계 확인 및 최대 3개 텔레그램 채팅 알림 연동" },
+          ],
+        },
+        {
+          title: { en: "For Administrators", km: "សម្រាប់អ្នកគ្រប់គ្រង", ko: "관리자용" },
+          features: [
+            { en: "Review pending restaurants and approve, reject, suspend, or reinstate listings with reasons", km: "ពិនិត្យអនុម័ត បដិសេធ ផ្អាក ឬបើកដំណើរការភោជនីយដ្ឋានឡើងវិញដោយមានមូលហេតុ", ko: "신규 매장 심사 및 사유를 포함한 승인·반려·정지·복구 처리" },
+            { en: "Create administrator accounts, suspend or reactivate users, and issue fragment-only password-reset links", km: "បង្កើតគណនី admin ផ្អាក ឬបើកគណនីឡើងវិញ និងចេញតំណកំណត់ពាក្យសម្ងាត់", ko: "관리자 계정 생성, 사용자 정지·복구, 일회용 비밀번호 재설정 링크 발급" },
+            { en: "Monitor reservations across all venues, maintain cuisine categories, and inspect the audit log", km: "តាមដានការកក់គ្រប់ហាង គ្រប់គ្រងប្រភេទម្ហូប និងពិនិត្យកំណត់ត្រាសវនកម្ម", ko: "전체 매장 예약 모니터링, 요리 카테고리 관리, 감사 로그 조회" },
+          ],
+        },
+      ],
+      architecture: {
+        principle: {
+          en: "The browser UI is convenience only; the Spring Boot API owns all authorization, ownership, and booking invariants, backed by PostgreSQL constraints.",
+          km: "ចំណុចប្រទាក់វេបគឺសម្រាប់ភាពងាយស្រួលប៉ុណ្ណោះ ចំណែក Spring Boot API ជាអ្នកគ្រប់គ្រងសិទ្ធិ កម្មសិទ្ធិទិន្នន័យ និងច្បាប់កក់ទាំងអស់ដោយមាន PostgreSQL ជាខែលការពារ។",
+          ko: "브라우저 UI는 편의 계층일 뿐이며, Spring Boot API가 모든 인증·인가·소유권·예약 규칙을 통제하고 PostgreSQL 제약 조건이 데이터 무결성을 보장합니다.",
+        },
+        steps: [
+          {
+            title: { en: "Edge & Browser Proxy", km: "Edge និង Browser Proxy", ko: "엣지 및 브라우저 프록시" },
+            body: {
+              en: "Next.js proxies /api/v1 requests on the same origin and enforces strict CSP, X-Frame-Options: DENY, and nosniff headers.",
+              km: "Next.js បញ្ជូនសំណើ /api/v1 លើ origin តែមួយ និងអនុវត្ត CSP, X-Frame-Options: DENY និង nosniff headers។",
+              ko: "Next.js가 동일 오리진에서 /api/v1 요청을 프록시하고 CSP, X-Frame-Options: DENY 등 보안 헤더를 적용합니다.",
+            },
+          },
+          {
+            title: { en: "API Auth & Tenant Isolation", km: "ការផ្ទៀងផ្ទាត់ និងការបែងចែកសិទ្ធិ API", ko: "API 인증 및 테넌트 격리" },
+            body: {
+              en: "In-memory HS256 JWTs pair with rotating HttpOnly refresh cookies, X-CSRF-Guard checks, rate limits, and per-restaurant ownership enforcement.",
+              km: "JWT HS256 ក្នុងអង្គចងចាំភ្ជាប់ជាមួយ HttpOnly refresh cookie ដែលប្តូរជាប្រចាំ ការត្រួតពិនិត្យ X-CSRF-Guard ការកំណត់អត្រាសំណើ និងការផ្ទៀងផ្ទាត់កម្មសិទ្ធិហាង។",
+              ko: "인메모리 HS256 JWT와 회전식 HttpOnly 리프레시 쿠키, X-CSRF-Guard, 요청 제한, 매장별 소유권 검증을 수행합니다.",
+            },
+          },
+          {
+            title: { en: "Database Exclusion & Audit", km: "ការការពារក្នុងមូលដ្ឋានទិន្នន័យ និងសវនកម្ម", ko: "DB 배제 제약 및 감사 기록" },
+            body: {
+              en: "PostgreSQL exclusion constraints block overlapping table bookings atomically, while security and moderation events write to an audit log.",
+              km: "PostgreSQL exclusion constraint រារាំងការកក់តុជាន់គ្នាដោយស្វ័យប្រវត្តិ ខណៈសកម្មភាពសន្តិសុខ និងការគ្រប់គ្រងត្រូវបានកត់ត្រាក្នុង audit log។",
+              ko: "PostgreSQL 배제 제약 조건이 테이블 중복 예약을 원자적으로 차단하며, 주요 보안·운영 이력을 감사 로그에 기록합니다.",
+            },
+          },
+        ],
+      },
+      technical: [
+        {
+          title: { en: "Concurrency-Safe Table Allocation", km: "ការចាត់តុដោយសុវត្ថិភាពក្រោមសំណើព្រមគ្នា", ko: "동시성 안전한 테이블 배정" },
+          body: {
+            en: "Availability evaluates weekly hours, overnight shifts, date exceptions, and IANA time zones (including DST). Bookings assign the smallest fitting active table, retry on contention, honor Idempotency-Key headers, and are guarded by a PostgreSQL exclusion constraint.",
+            km: "ការគណនាម៉ោងទំនេរពិនិត្យម៉ោងប្រចាំសប្តាហ៍ ម៉ោងឆ្លងថ្ងៃ ថ្ងៃលើកលែង និងតំបន់ពេលវេលា IANA។ ប្រព័ន្ធជ្រើសតុតូចបំផុតដែលសមស្រប គាំទ្រ Idempotency-Key និងការពារការកក់ជាន់គ្នាដោយ PostgreSQL exclusion constraint។",
+            ko: "주간 영업시간, 야간 영업, 예외 일정, IANA 시간대(서머타임 포함)를 계산해 가능한 슬롯을 생성합니다. 가장 작은 적합 테이블을 자동 배정하고 Idempotency-Key를 지원하며 PostgreSQL 배제 제약으로 중복을 차단합니다.",
+          },
+        },
+        {
+          title: { en: "Hardened Session & Access Control", km: "ប្រព័ន្ធ Session និងការគ្រប់គ្រងសិទ្ធិរឹងមាំ", ko: "강화된 세션 및 접근 통제" },
+          body: {
+            en: "Uses BCrypt (cost 12) with constant-time unknown-email checks, 14-day refresh token families with reuse revocation and Web Locks cross-tab sync, active-admin re-checks, and an AuthorizationMatrixIT suite testing every mapped endpoint against every role.",
+            km: "ប្រើ BCrypt (cost 12) ការបង្វិល refresh token រយៈពេល ១៤ ថ្ងៃជាមួយការរកឃើញការប្រើឡើងវិញ Web Locks សម្រាប់ tab ច្រើន និងតេស្ត AuthorizationMatrixIT ដែលផ្ទៀងផ្ទាត់គ្រប់ API endpoint តាមតួនាទីនីមួយៗ។",
+            ko: "BCrypt(cost 12) 및 상수 시간 이메일 검증, 재사용 탐지·폐기를 포함한 14일 리프레시 토큰 패밀리, Web Locks 기반 멀티 탭 동기화, 그리고 모든 엔드포인트의 역할별 권한을 검증하는 AuthorizationMatrixIT를 구현했습니다.",
+          },
+        },
+        {
+          title: { en: "Transactional Telegram Alerts", km: "ការជូនដំណឹង Telegram តាមប្រព័ន្ធជួររង់ចាំ", ko: "트랜잭션 기반 텔레그램 알림" },
+          body: {
+            en: "Owners connect private or group Telegram chats via SHA-256-hashed one-time link codes. Alerts are queued inside the reservation database transaction and delivered asynchronously with retry backoff and PostgreSQL advisory-locked polling.",
+            km: "ម្ចាស់ហាងភ្ជាប់ឆាត Telegram ដោយប្រើកូដប្រើបានម្តងដែលបម្លែងជា SHA-256។ ការជូនដំណឹងត្រូវបានរក្សាទុកក្នុង transaction តែមួយជាមួយការកក់ និងផ្ញើដោយស្វ័យប្រវត្តិជាមួយការព្យាយាមឡើងវិញ។",
+            ko: "SHA-256 해시 일회용 코드로 텔레그램 개인·그룹 채팅을 연동합니다. 예약 트랜잭션과 함께 알림을 큐에 저장하고 PostgreSQL 어드바이저리 락 기반 폴링과 재시도 백오프로 안정적으로 전송합니다.",
+          },
+        },
+        {
+          title: { en: "Full-Stack Verification & Ops", km: "ការធ្វើតេស្តពេញលេញ និងប្រតិបត្តិការ", ko: "풀스택 검증 및 운영 환경" },
+          body: {
+            en: "Verified with JUnit 5 and Testcontainers, Vitest, Playwright E2E with axe-core accessibility audits, k6 load testing, and Gitleaks/OSV security scans, plus Flyway migrations, local/S3 media storage, Caddy TLS edge config, and PostgreSQL backup scripts.",
+            km: "បានផ្ទៀងផ្ទាត់ដោយ JUnit 5, Testcontainers, Vitest, Playwright រួមជាមួយ axe-core, តេស្តផ្ទុក k6 និងការស្កេនសន្តិសុខ Gitleaks/OSV ព្រមទាំង Flyway, S3/local storage, Caddy និងស្គ្រីបបម្រុងទុក PostgreSQL។",
+            ko: "JUnit 5·Testcontainers, Vitest, Playwright 및 axe-core 접근성 검사, k6 부하 테스트, Gitleaks·OSV 보안 스캔으로 검증했으며, Flyway 마이그레이션, S3·로컬 미디어 저장소, Caddy, 백업 스크립트를 갖췄습니다.",
+          },
+        },
+      ],
+      stackGroups: [
+        { title: { en: "Frontend", km: "Frontend", ko: "프론트엔드" }, items: ["Next.js", "React", "TypeScript", "Tailwind CSS", "HeroUI"] },
+        { title: { en: "Backend & Data", km: "Backend និងទិន្នន័យ", ko: "백엔드 및 데이터" }, items: ["Java", "Spring Boot", "Spring Security", "PostgreSQL", "Flyway", "REST APIs"] },
+        { title: { en: "Testing & Security", km: "ការធ្វើតេស្ត និងសន្តិសុខ", ko: "테스트 및 보안" }, items: ["JUnit 5", "Testcontainers", "Vitest", "Playwright", "axe-core", "k6"] },
+        { title: { en: "Infra & Integrations", km: "ហេដ្ឋារចនាសម្ព័ន្ធ", ko: "인프라 및 연동" }, items: ["Docker", "Docker Compose", "Caddy", "AWS S3 SDK", "Telegram Bot API"] },
+      ],
+      mentors: [],
+    },
+    thumbnail: "/images/projects/restaurant-booking.webp",
+    art: "booking",
+    github: "https://github.com/HornVanhong/restaurant_booking",
+    demo: "https://web-production-3c962620.up.railway.app/en",
+  },
 ];
 
 /** Every technology a project names: its card tags plus its full grouped stack. */
