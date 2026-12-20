@@ -30,11 +30,11 @@ export function ProjectGrid({ items, slots, labels }: Props) {
         ))}
         <p aria-live="polite" className="ml-auto font-mono text-sm text-dim">{labels.showing} {visible.length}</p>
       </div>
-      <div className="grid gap-6 lg:grid-cols-2 lg:[&>*:first-child]:col-span-2">
+      <div className="grid gap-6 lg:grid-cols-2">
         {visible.map((item, i) => (
           <m.div
             key={`${filter}-${item.slug}`}
-            className="reveal min-w-0"
+            className={cn("reveal min-w-0", (i === 0 || (visible.length % 2 === 0 && i === visible.length - 1)) && "lg:col-span-2")}
             initial={{ opacity: 0, y: 18 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: "0px 0px -40px 0px" }}
