@@ -154,7 +154,7 @@ function ShieldEmblem({ scale = 1, color = GREEN }: { scale?: number; color?: st
 
 function HomeZone({ text }: { text: ExhibitText }) {
   const { home } = layout;
-  const avatar = useImageTexture("/images/profle/VH_Profile_cutout.webp", 720);
+  const avatar = useImageTexture("/images/profle/VH_Profile_cutout_full.webp", 720);
   const holo = useMemo(() => (avatar ? createHologramMaterial("#7dffc0", avatar, 1.25) : null), [avatar]);
   const rings = useRef<THREE.Group>(null);
   useFrame((_, d) => {

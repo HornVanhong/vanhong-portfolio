@@ -125,7 +125,7 @@ function Content({ id, lang, t, hero, newTab, pending, onSection }: Props) {
       return (
         <>
           <div className="flex items-center gap-5">
-            <Image src="/images/profle/VH_Profile_cutout.webp" alt="" width={96} height={96} unoptimized className="size-24 shrink-0 rounded-full border border-neon/50 bg-neon/10 object-cover" />
+            <Image src="/images/profle/VH_Profile_cutout_full.webp" alt="" width={96} height={96} unoptimized className="size-24 shrink-0 rounded-full border border-neon/50 bg-neon/10 object-cover" />
             <div>
               <p className="font-mono text-xs text-neon">{hero.hello}</p>
               <h2 id="world-panel-title" className="text-3xl font-bold text-ink md:text-4xl">{profile.displayName[lang]}</h2>

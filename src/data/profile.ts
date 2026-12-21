@@ -5,7 +5,7 @@ export const profile: Profile = {
   displayName: { en: "Horn Vanhong", km: "Horn Vanhong", ko: "헌 완홓" },
   brand: "VH//SECURITY",
   location: { en: "Phnom Penh, Cambodia", km: "ភ្នំពេញ កម្ពុជា", ko: "캄보디아 프놈펜" },
-  photo: "/images/profle/vanhong_profile.jpg",
+  photo: "/images/profle/vanhong_profile_full.jpg",
   cv: "/cv/Horn-Vanhong-CV.pdf",
   email: "vanhonghorn37@gmail.com",
   social: {

@@ -4,10 +4,11 @@ import { toolIcons } from "@/data/tools";
 import { cn } from "@/lib/utils";
 
 /**
- * VH_Profile.png with the blue studio background keyed out (transparent WebP, same hair-to-tie square crop).
- * The circle's own dark neon backdrop shows through. Used only here; profile.photo (used elsewhere) is unchanged.
+ * Transparent WebP cutout of the profile portrait (hair-to-chest square crop).
+ * The circle's own dark neon backdrop shows through. Used in the orbit, world HUD, and 3D avatar; profile.photo is the full portrait.
  */
-const ORBIT_PHOTO = "/images/profle/VH_Profile_cutout.webp";
+const ORBIT_PHOTO = "/images/profle/VH_Profile_cutout_full.webp";
+const HERO_PHOTO = "/images/profle/VH_Profile_hero_cutout.webp";
 
 /** No Node.js mark ships in public/images/tools, so it is drawn inline. */
 const NodeMark = () => (
@@ -62,7 +63,7 @@ const tilted = [
   { tilt: -16, dur: "24s", dir: "normal", names: stack.slice(0, 8) },
   { tilt: 16, dur: "28s", dir: "reverse", names: stack.slice(8) },
 ] as const;
-const CY = 56; // the orbits sit a little below centre, so they cross the suit rather than the face
+const CY = 62; // the orbits cross the chest/arms cleanly below the face
 const arc = (front: boolean) => (front ? `M96 ${CY}A46 17 0 0 1 4 ${CY}` : `M4 ${CY}A46 17 0 0 1 96 ${CY}`);
 
 function TiltArcs({ front }: { front: boolean }) {
@@ -173,10 +174,23 @@ export function ProfileOrbit({ alt, label, status, variant = "hud", className }:
       {variant === "orbit3d" && <TiltArcs front={false} />}
 
       <div className="profile-photo">
-        <Image src={ORBIT_PHOTO} alt={alt} fill priority sizes="(min-width: 1024px) 20rem, 75vw" className="object-cover transition-transform duration-700 ease-out group-hover:scale-105" />
-        <span aria-hidden className="photo-scan" />
-        <span aria-hidden className="absolute inset-0 rounded-full bg-linear-to-t from-bg/70 via-transparent to-transparent" />
-        <span aria-hidden className="absolute inset-0 rounded-full bg-linear-to-t from-neon/10 via-transparent to-transparent" />
+        {variant === "orbit3d" ? (
+          <Image
+            src={HERO_PHOTO}
+            alt={alt}
+            fill
+            priority
+            sizes="(min-width: 1024px) 36rem, 85vw"
+            className="object-contain object-bottom drop-shadow-[0_0_28px_rgba(0,255,136,0.18)] transition-transform duration-700 ease-out group-hover:scale-[1.03]"
+          />
+        ) : (
+          <>
+            <Image src={ORBIT_PHOTO} alt={alt} fill priority sizes="(min-width: 1024px) 20rem, 75vw" className="object-cover transition-transform duration-700 ease-out group-hover:scale-105" />
+            <span aria-hidden className="photo-scan" />
+            <span aria-hidden className="absolute inset-0 rounded-full bg-linear-to-t from-bg/70 via-transparent to-transparent" />
+            <span aria-hidden className="absolute inset-0 rounded-full bg-linear-to-t from-neon/10 via-transparent to-transparent" />
+          </>
+        )}
       </div>
       {status && (
         <p className="orbit-status"><span aria-hidden className="ping size-[0.55em] shrink-0 rounded-full bg-neon shadow-[0_0_8px_#00ff88]" />{status}</p>

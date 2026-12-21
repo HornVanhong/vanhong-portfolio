@@ -41,7 +41,7 @@ export function Hero({ lang, dict }: { lang: Locale; dict: Dictionary }) {
         <div aria-hidden className="crt" />
 
         <div className="relative mx-auto flex min-h-[calc(100svh-1.5rem)] max-w-[112rem] flex-col px-5 pb-1 pt-20 md:px-9">
-          <div className="grid flex-1 items-center gap-8 lg:grid-cols-[minmax(0,1fr)_26rem] xl:grid-cols-[minmax(0,1fr)_31rem] 2xl:grid-cols-[minmax(0,1fr)_36rem] lg:items-center">
+          <div className="grid flex-1 items-center gap-8 lg:grid-cols-[minmax(0,1fr)_28rem] xl:grid-cols-[minmax(0,1fr)_34rem] 2xl:grid-cols-[minmax(0,1fr)_39rem] lg:items-center">
             <div className="boot min-w-0 lg:max-w-[46rem] lg:pt-3">
               <div className="font-mono text-sm leading-relaxed md:text-base">
                 <p className="text-green">root@vanhong:~$ <span className="typing text-ink" style={{ "--chars": `${WHOAMI.length}ch`, "--steps": WHOAMI.length } as CSSProperties}>{WHOAMI}</span></p>
@@ -67,7 +67,7 @@ export function Hero({ lang, dict }: { lang: Locale; dict: Dictionary }) {
               </div>
               <div className="mt-5 flex gap-3"><SocialLinks dict={dict} compact /></div>
             </div>
-            <div className="boot boot-side order-first mx-auto w-full max-w-[19rem] sm:max-w-[26rem] lg:order-none lg:max-w-none"><ProfileOrbit variant="orbit3d" alt={t.portraitAlt} label={dict.projects.stack} status={profile.openToOpportunities ? dict.common.available : undefined} /></div>
+            <div className="boot boot-side order-first mx-auto w-full max-w-[21rem] sm:max-w-[27rem] lg:order-none lg:max-w-none"><ProfileOrbit variant="orbit3d" alt={t.portraitAlt} label={dict.projects.stack} status={profile.openToOpportunities ? dict.common.available : undefined} /></div>
           </div>
 
           <div className="boot boot-late relative mt-4">

@@ -349,8 +349,13 @@
     box-shadow: 0 0 0 0.45cqi rgba(5, 8, 7, 0.9), 0 0 12px rgba(0, 255, 136, 0.25);
   }
   /* 3D tilted orbit variant: positions come from sin/cos of an animated angle, so depth (scale, opacity, z-index) follows each icon around. */
-  .profile-orbit[data-variant="orbit3d"] .profile-photo { inset: 13%; z-index: 2; }
-  .profile-orbit[data-variant="orbit3d"] .orbit-status { top: 93%; z-index: 4; }
+  .profile-orbit[data-variant="orbit3d"] .profile-photo {
+    inset: -4% 2% 2%; z-index: 2;
+    border: 0; border-radius: 0; box-shadow: none; background: transparent; overflow: visible;
+    mask-image: linear-gradient(to bottom, #000 84%, transparent 100%);
+  }
+  .profile-orbit[data-variant="orbit3d"] .orbit-status { top: 96%; z-index: 4; }
+  .profile-orbit[data-variant="orbit3d"] .tilt-item { top: 62%; }
   .orbit3d-glow {
     position: absolute; inset: 4%; border-radius: 9999px;
     /* Dark core first, so the hero artwork behind does not show through the orbit. */
