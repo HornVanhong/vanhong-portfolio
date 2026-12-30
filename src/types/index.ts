@@ -30,7 +30,7 @@ export interface SkillCategory {
 export const PROJECT_FILTERS = ["security", "ai", "web"] as const;
 export type ProjectFilter = (typeof PROJECT_FILTERS)[number];
 
-export type ProjectArtName = "recon" | "scanner" | "classroom" | "booking";
+export type ProjectArtName = "recon" | "scanner" | "classroom" | "booking" | "resort" | "career" | "wedding" | "translator" | "korean";
 
 /** Long-form detail-page content. Projects without one show only the flow. */
 export interface ProjectCaseStudy {

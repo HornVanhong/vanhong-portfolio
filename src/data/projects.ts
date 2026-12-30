@@ -476,6 +476,537 @@ export const projects: Project[] = [
     github: "https://github.com/HornVanhong/restaurant_booking",
     demo: "https://web-production-3c962620.up.railway.app/en",
   },
+  {
+    slug: "video-translator-khmer",
+    title: "Video Translator Khmer",
+    category: {
+      en: "AI Video Translation & Dubbing SaaS",
+      km: "SaaS បកប្រែ និងបញ្ចូលសំឡេងវីដេអូដោយ AI",
+      ko: "AI 영상 번역 및 더빙 SaaS",
+    },
+    filters: ["ai", "web"],
+    description: {
+      en: "A full-stack SaaS studio that translates Chinese drama videos into natural Khmer subtitles, burns styled captions and watermarks directly into exported MP4s, and optionally produces AI Khmer dubbing while preserving background music and SFX with Demucs.",
+      km: "វេទិកា SaaS ពេញលេញសម្រាប់បកប្រែវីដេអូរឿងភាគចិនទៅជាចំណងជើងរងខ្មែរធម្មជាតិ ដុតបញ្ចូលអក្សររត់ និង watermark ទៅក្នុងឯកសារ MP4 ព្រមទាំងអាចបញ្ចូលសំឡេងខ្មែរដោយ AI ដោយរក្សាភ្លេង និងសំឡេងបរិយាកាសតាមរយៈ Demucs។",
+      ko: "중국 드라마 영상을 자연스러운 크메르어 자막으로 번역하고, 스타일 자막·워터마크를 MP4에 직접 합성하며, Demucs로 배경음악과 효과음을 유지한 채 AI 크메르어 더빙까지 생성하는 풀스택 SaaS 스튜디오입니다.",
+    },
+    stack: ["Next.js", "TypeScript", "Python", "FastAPI", "PostgreSQL", "Docker", "Gemini API"],
+    highlights: [
+      { en: "ASR + OCR Refinement", km: "ការផ្ទៀងផ្ទាត់ ASR + OCR", ko: "ASR + OCR 자막 보정" },
+      { en: "Contextual Khmer Translation", km: "ការបកប្រែខ្មែរតាមបរិបទ", ko: "문맥 기반 크메르어 번역" },
+      { en: "AI Dubbing + Demucs", km: "បញ្ចូលសំឡេង AI + Demucs", ko: "AI 더빙 + Demucs 배경 유지" },
+      { en: "Synced Timeline Editor", km: "កម្មវិធីកែសម្រួលបន្ទាត់ពេលវេលា", ko: "동기화 타임라인 에디터" },
+    ],
+    flow: [
+      { en: "Upload a drama video or import via supported social URL, with automatic episode splitting", km: "បង្ហោះវីដេអូរឿង ឬនាំចូលពីតំណបណ្តាញសង្គម ដោយបំបែកភាគដោយស្វ័យប្រវត្តិ", ko: "영상 업로드 또는 지원 URL 가져오기 및 자동 회차 분할" },
+      { en: "Extract speech audio and transcribe timestamps using Whisper or cloud speech APIs", km: "ស្រង់សំឡេង និងបម្លែងជាអត្ថបទតាមពេលវេលាដោយ Whisper ឬ cloud speech APIs", ko: "Whisper 또는 클라우드 음성 API로 타임스탬프 기반 대사 추출" },
+      { en: "Refine homophones with OCR frame scanning and run contextual batch translation to Khmer", km: "ផ្ទៀងផ្ទាត់ពាក្យដោយ OCR និងបកប្រែជាក្រុមតាមបរិបទទៅជាភាសាខ្មែរ", ko: "OCR 프레임 스캔으로 동음이의어를 보정하고 문맥 단위로 크메르어 번역" },
+      { en: "Review and fine-tune lines in the synchronized video player and timeline editor", km: "ពិនិត្យ និងកែសម្រួលបន្ទាត់អក្សរក្នុងកម្មវិធីចាក់វីដេអូ និង timeline editor", ko: "동기화된 플레이어와 타임라인 에디터에서 자막 미세 조정" },
+      { en: "Export SRT/VTT/ASS, burn Khmer subtitles and watermarks via FFmpeg, or render dubbed MP4", km: "នាំចេញ SRT/VTT/ASS ដុតបញ្ចូលចំណងជើងរង និង watermark ដោយ FFmpeg ឬបញ្ចូលសំឡេង", ko: "SRT/VTT/ASS 내보내기, FFmpeg 자막·워터마크 합성 및 더빙 MP4 렌더링" },
+    ],
+    note: null,
+    caseStudy: {
+      tagline: {
+        en: "Turn Chinese dramas into natural Khmer subtitles and dubbed releases.",
+        km: "បម្លែងរឿងភាគចិនទៅជាចំណងជើងរង និងសំឡេងបញ្ចូលភាសាខ្មែរធម្មជាតិ។",
+        ko: "중국 드라마를 자연스러운 크메르어 자막과 더빙 영상으로 변환합니다.",
+      },
+      problem: {
+        en: "Localizing long-form drama episodes into Khmer normally requires manual transcription, fixing homophones, careful pronoun translation, subtitle timing, rendering with proper Khmer font shaping, and re-mixing voiceovers. Video Translator Khmer automates the entire pipeline behind a single workspace while keeping a human editor in control before final export.",
+        km: "ការបកប្រែរឿងភាគចិនទៅជាភាសាខ្មែរជាធម្មតាត្រូវការការស្តាប់សរសេរឡើងវិញដោយដៃ កែពាក្យសំឡេងដូចគ្នា ប្រែសព្វនាមឱ្យត្រូវបរិបទ កំណត់ពេលអក្សរ និងបញ្ចូលសំឡេង។ Video Translator Khmer ធ្វើស្វ័យប្រវត្តិកម្មលំហូរការងារទាំងមូលក្នុងកន្លែងតែមួយ ខណៈអ្នកកែសម្រួលអាចពិនិត្យកែលម្អមុននាំចេញ។",
+        ko: "중국 드라마를 크메르어로 현지화하려면 대사 받아쓰기, 동음이의어 교정, 호칭·대명사 번역, 자막 싱크 조정, 크메르어 폰트 셰이핑 렌더링, 더빙 믹싱까지 많은 수작업이 필요합니다. Video Translator Khmer는 전체 파이프라인을 자동화하고 최종 내보내기 전 편집자가 직접 검수할 수 있게 합니다.",
+      },
+      rolesKind: "interfaces",
+      roles: [
+        {
+          title: { en: "Dashboard & Upload Drawer", km: "ផ្ទាំងគ្រប់គ្រង និងការបង្ហោះ", ko: "대시보드 및 업로드 드로어" },
+          features: [
+            { en: "Drag-and-drop video upload and social URL import with episode grouping, search, sort, and filters", km: "អូសទម្លាក់វីដេអូ និងនាំចូលតំណបណ្តាញសង្គម ជាមួយការរៀបក្រុមតាមភាគ ស្វែងរក និងចម្រោះ", ko: "드래그 앤 드롭 업로드, URL 가져오기, 드라마·회차 그룹화 및 검색·필터" },
+            { en: "Automatic multi-episode splitting and real-time job progress polling", km: "បំបែកភាគដោយស្វ័យប្រវត្តិ និងតាមដានដំណើរការការងារជាក់ស្តែង", ko: "자동 다회차 분할 및 실시간 작업 진행률 모니터링" },
+            { en: "Facebook post studio for generating localized captions alongside finished videos", km: "ស្ទូឌីយោរៀបចំបង្ហោះ Facebook សម្រាប់បង្កើត caption ជាមួយវីដេអូដែលបានបញ្ចប់", ko: "완성 영상용 페이스북 게시물 캡션 생성 스튜디오" },
+          ],
+        },
+        {
+          title: { en: "Synchronized Subtitle Editor", km: "កម្មវិធីកែចំណងជើងរង", ko: "동기화 자막 에디터" },
+          features: [
+            { en: "Video playback synced line-by-line with editable Chinese source and Khmer translations", km: "ចាក់វីដេអូស្របតាមបន្ទាត់អក្សរចិន និងអក្សរប្រែខ្មែរដែលអាចកែបាន", ko: "중국어 원문과 크메르어 번역 자막을 영상 재생과 줄 단위로 동기화 편집" },
+            { en: "Export subtitle tracks as SRT, VTT, or ASS files", km: "នាំចេញឯកសារចំណងជើងរងជាទម្រង់ SRT, VTT ឬ ASS", ko: "SRT, VTT, ASS 형식 자막 파일 내보내기" },
+            { en: "Watermark configuration and dynamic subtitle toggle prior to burning", km: "កំណត់ watermark និងជម្រើសបើក/បិទចំណងជើងរងមុនដុតបញ្ចូល", ko: "합성 전 워터마크 설정 및 동적 자막 토글 지원" },
+          ],
+        },
+        {
+          title: { en: "Library & Playback", km: "បណ្ណាល័យ និងការចាក់វីដេអូ", ko: "라이브러리 및 재생" },
+          features: [
+            { en: "Dedicated library workspace to preview and download finished subtitled or dubbed exports", km: "បណ្ណាល័យសម្រាប់មើលសាកល្បង និងទាញយកវីដេអូដែលបានបកប្រែ ឬបញ្ចូលសំឡេងរួច", ko: "완료된 자막·더빙 결과물을 미리보기하고 다운로드하는 전용 라이브러리" },
+            { en: "JWT-authenticated access to user projects, jobs, and exported media", km: "ការគ្រប់គ្រងសិទ្ធិចូលប្រើគម្រោង និងឯកសារនាំចេញដោយ JWT", ko: "JWT 인증 기반 사용자별 프로젝트·작업·미디어 접근 관리" },
+          ],
+        },
+      ],
+      architecture: {
+        principle: {
+          en: "Heavy media and AI work runs asynchronously behind FastAPI, falling back gracefully from Celery/Redis and PostgreSQL to local BackgroundTasks and SQLite during development.",
+          km: "ការងារដំណើរការវីដេអូ និង AI ធ្ងន់ៗត្រូវបានដំណើរការក្រោយឆាកពីក្រោយ FastAPI ហើយអាចបត់បែនពី Celery/Redis និង PostgreSQL មក BackgroundTasks និង SQLite សម្រាប់ការអភិវឌ្ឍ។",
+          ko: "무거운 미디어·AI 작업은 FastAPI 뒤에서 비동기 파이프라인으로 실행되며, 개발 환경에서는 Celery/Redis·PostgreSQL 대신 BackgroundTasks·SQLite 폴백 모드를 지원합니다.",
+        },
+        steps: [
+          {
+            title: { en: "Ingest & Transcribe", km: "នាំចូល និងបម្លែងសំឡេង", ko: "수집 및 음성 인식" },
+            body: {
+              en: "FastAPI validates uploads and queues FFmpeg audio extraction, speech transcription, and OCR frame refinement.",
+              km: "FastAPI ផ្ទៀងផ្ទាត់ការបង្ហោះ និងដាក់ជួរ FFmpeg ស្រង់សំឡេង បម្លែងអត្ថបទ និងផ្ទៀងផ្ទាត់ដោយ OCR។",
+              ko: "FastAPI가 업로드를 검증하고 FFmpeg 오디오 추출, 음성 인식, OCR 프레임 보정을 큐에 등록합니다.",
+            },
+          },
+          {
+            title: { en: "Contextual Translation", km: "ការបកប្រែតាមបរិបទ", ko: "문맥 번역" },
+            body: {
+              en: "Dialogue batches are translated with Gemini, OpenAI, or Ollama to preserve drama tone, pronouns, and honorifics in Khmer.",
+              km: "បកប្រែការសន្ទនាជាក្រុមដោយ Gemini, OpenAI ឬ Ollama ដើម្បីរក្សាអារម្មណ៍ សព្វនាម និងគារវកិច្ចក្នុងភាសាខ្មែរ។",
+              ko: "Gemini, OpenAI, Ollama로 대사를 묶어 번역해 크메르어 어조, 대명사, 존칭의 일관성을 유지합니다.",
+            },
+          },
+          {
+            title: { en: "Render & Dub", km: "ដំណើរការ និងបញ្ចូលសំឡេង", ko: "렌더링 및 더빙" },
+            body: {
+              en: "Pillow (HarfBuzz/raqm Khmer shaping) and FFmpeg burn subtitles and watermarks, while Demucs and TTS mix dubbed audio stems.",
+              km: "Pillow (ជាមួយ HarfBuzz/raqm សម្រាប់អក្សរខ្មែរ) និង FFmpeg ដុតបញ្ចូលចំណងជើងរង ខណៈ Demucs និង TTS លាយសំឡេងបញ្ចូល។",
+              ko: "Pillow(HarfBuzz 크메르어 셰이핑)와 FFmpeg로 자막·워터마크를 합성하고 Demucs·TTS로 더빙 오디오를 믹싱합니다.",
+            },
+          },
+        ],
+      },
+      technical: [
+        {
+          title: { en: "Khmer Script Shaping & Burning", km: "ការបង្ហាញអក្សរខ្មែរ និងការដុតបញ្ចូល", ko: "크메르어 셰이핑 및 자막 합성" },
+          body: {
+            en: "Complex Khmer consonant clusters and diacritics break under naive text renderers. Using Pillow with HarfBuzz/raqm piped into FFmpeg preserves accurate Khmer ligatures, borders, shadows, and watermark placement.",
+            km: "អក្សរខ្មែរដែលមានជើង និងស្រៈច្រើនងាយខូចទ្រង់ទ្រាយលើកម្មវិធីបង្ហាញអត្ថបទធម្មតា។ ការប្រើ Pillow ជាមួយ HarfBuzz/raqm បញ្ជូនទៅ FFmpeg ជួយរក្សារូបរាងអក្សរខ្មែរ ស្រមោល និង watermark បានត្រឹមត្រូវ។",
+            ko: "크메르어 합자·발음기호는 일반 렌더러에서 깨지기 쉽습니다. HarfBuzz/raqm 기반 Pillow 렌더링을 FFmpeg 파이프로 연결해 정확한 크메르어 글리프, 테두리, 그림자, 워터마크를 출력합니다.",
+          },
+        },
+        {
+          title: { en: "Source Separation & AI Dubbing", km: "ការបំបែកសំឡេង និងការបញ្ចូលសំឡេង AI", ko: "음원 분리 및 AI 더빙" },
+          body: {
+            en: "Demucs removes original Chinese dialogue while retaining music and sound-effect stems, then mixes time-aligned Khmer TTS generated via Edge TTS, OpenAI, or gTTS with sidechain ducking.",
+            km: "Demucs លុបសំឡេងសន្ទនាចិនដើមដោយរក្សាភ្លេង និងសំឡេងបរិយាកាស រួចលាយសំឡេងខ្មែរ AI ពី Edge TTS, OpenAI ឬ gTTS តាមពេលវេលាកំណត់។",
+            ko: "Demucs로 원본 중국어 대사를 분리하고 배경음악·효과음 스템을 유지한 뒤 Edge TTS, OpenAI, gTTS로 생성한 크메르어 음성을 사이드체인 덕킹과 함께 믹싱합니다.",
+          },
+        },
+        {
+          title: { en: "Hybrid Local / Cloud Worker Queue", km: "ជួរការងារកូនកាត់ Local / Cloud", ko: "하이브리드 로컬·클라우드 워커 큐" },
+          body: {
+            en: "Runs across Dockerized Next.js, FastAPI, Celery, Redis, and PostgreSQL in production, with automatic fallback to SQLite and FastAPI BackgroundTasks for lightweight local testing.",
+            km: "ដំណើរការលើ Docker ជាមួយ Next.js, FastAPI, Celery, Redis និង PostgreSQL ព្រមទាំងអាចប្តូរមក SQLite និង BackgroundTasks ដោយស្វ័យប្រវត្តិសម្រាប់ការសាកល្បងក្នុងម៉ាស៊ីន។",
+            ko: "운영 환경에서는 Docker 기반 Next.js, FastAPI, Celery, Redis, PostgreSQL로 동작하며, 로컬 개발 시에는 SQLite와 FastAPI BackgroundTasks로 자동 전환됩니다.",
+          },
+        },
+      ],
+      stackGroups: [
+        { title: { en: "Frontend", km: "Frontend", ko: "프론트엔드" }, items: ["Next.js", "React", "TypeScript", "Tailwind CSS"] },
+        { title: { en: "Backend & Queue", km: "Backend និង Queue", ko: "백엔드 및 큐" }, items: ["Python", "FastAPI", "SQLAlchemy", "Celery", "Redis", "PostgreSQL", "SQLite"] },
+        { title: { en: "AI & Media Pipeline", km: "AI និងដំណើរការវីដេអូ", ko: "AI 및 미디어 파이프라인" }, items: ["Faster Whisper", "EasyOCR", "Gemini API", "OpenAI API", "Ollama", "Demucs", "FFmpeg", "Edge TTS", "Pillow"] },
+        { title: { en: "Infrastructure", km: "ហេដ្ឋារចនាសម្ព័ន្ធ", ko: "인프라" }, items: ["Docker", "Docker Compose", "REST APIs"] },
+      ],
+      mentors: [],
+    },
+    thumbnail: "/images/projects/video-translator-khmer.webp",
+    art: "translator",
+    github: "https://github.com/HornVanhong/DramTranslatorAI",
+    demo: null,
+  },
+  {
+    slug: "nextstep",
+    title: "NextStep",
+    category: {
+      en: "Cambodia Career & Readiness Platform",
+      km: "វេទិកាអាជីព និងត្រៀមខ្លួនការងារកម្ពុជា",
+      ko: "캄보디아 커리어 및 취업 준비 플랫폼",
+    },
+    filters: ["web"],
+    description: {
+      en: "A full-stack career discovery, readiness, and recruitment platform built for university students, fresh graduates, and verified employers in Cambodia. Guides candidates from discovery through preparation, PDF CV upload, application tracking, Telegram HR reachability, and employer SaaS analytics.",
+      km: "វេទិកាស្វែងរកការងារ ត្រៀមខ្លួន និងជ្រើសរើសបុគ្គលិកពេញលេញសម្រាប់និស្សិត អ្នកទើបបញ្ចប់ការសិក្សា និងក្រុមហ៊ុនដែលបានផ្ទៀងផ្ទាត់នៅកម្ពុជា។ ណែនាំបេក្ខជនពីការស្វែងរក ការរៀបចំខ្លួន ការបង្ហោះ CV PDF ការតាមដានពាក្យស្នើសុំ រហូតដល់ការវិភាគសម្រាប់និយោជក។",
+      ko: "캄보디아 대학생·신입 구직자와 검증된 기업을 연결하는 풀스택 커리어 탐색·취업 준비·채용 플랫폼입니다. 탐색부터 준비, PDF 이력서 업로드, 지원 현황 추적, 텔레그램 HR 연결, 기업용 채용 분석까지 하나의 흐름으로 제공합니다.",
+    },
+    stack: ["Vue 3", "TypeScript", "Tailwind CSS", "Java", "Spring Boot", "PostgreSQL", "Docker", "REST APIs"],
+    highlights: [
+      { en: "5-Stage Career Journey", km: "ដំណើរអាជីព ៥ ដំណាក់កាល", ko: "5단계 커리어 여정" },
+      { en: "Employer SaaS Analytics", km: "ការវិភាគសម្រាប់និយោជក", ko: "기업용 채용 분석 대시보드" },
+      { en: "PDF CV Workspace", km: "កន្លែងគ្រប់គ្រង CV PDF", ko: "PDF 이력서 워크스페이스" },
+      { en: "Verified Trust Console", km: "ផ្ទាំងផ្ទៀងផ្ទាត់សុវត្ថិភាព", ko: "검증·신뢰 관리 콘솔" },
+    ],
+    flow: [
+      { en: "Discover internships and entry-level roles using Cards or Split Inspector view with keyboard shortcuts", km: "ស្វែងរកការងារហាត់ការ និងការងារកម្រិតដំបូង ជាមួយទម្រង់ Cards ឬ Split Inspector និងផ្លូវកាត់ក្តារចុច", ko: "카드·분할 인스펙터 뷰와 단축키로 인턴십 및 신입 포지션 탐색" },
+      { en: "Check transparent readiness criteria along the 5-stage career journey before applying", km: "ពិនិត្យលក្ខខណ្ឌត្រៀមខ្លួនច្បាស់លាស់តាមដំណើរអាជីព ៥ ដំណាក់កាលមុនដាក់ពាក្យ", ko: "지원 전 5단계 커리어 여정의 투명한 준비 기준 확인" },
+      { en: "Upload, validate, and preview a PDF CV and attach it in one click", km: "បង្ហោះ ផ្ទៀងផ្ទាត់ និងមើលសាកល្បង CV PDF ហើយភ្ជាប់ដោយចុចម្តង", ko: "PDF 이력서 업로드·검증·미리보기 및 원클릭 첨부" },
+      { en: "Track application stages with direct Telegram HR and Google Maps interview links", km: "តាមដានដំណាក់កាលដាក់ពាក្យ ជាមួយតំណ Telegram HR និងផែនទីសម្ភាសន៍ Google Maps", ko: "지원 단계 추적 및 텔레그램 HR·구글 지도 면접 위치 바로가기" },
+      { en: "Employers review applicants with analytics while admins verify companies and moderate reports", km: "និយោជកពិនិត្យបេក្ខជនជាមួយស្ថិតិ ខណៈអ្នកគ្រប់គ្រងផ្ទៀងផ្ទាត់ក្រុមហ៊ុន និងត្រួតពិនិត្យរបាយការណ៍", ko: "기업은 분석과 함께 지원자를 검토하고, 관리자는 기업 인증과 신고를 처리" },
+    ],
+    note: null,
+    caseStudy: {
+      tagline: {
+        en: "Discover → Prepare → Apply → Track → Get Hired.",
+        km: "ស្វែងរក → ត្រៀមខ្លួន → ដាក់ពាក្យ → តាមដាន → ទទួលបានការងារ។",
+        ko: "탐색 → 준비 → 지원 → 추적 → 채용.",
+      },
+      problem: {
+        en: "Entry-level job boards often leave students guessing what employers actually expect and offer zero visibility after hitting submit. NextStep structures hiring around transparent readiness checklists, verified employer profiles, local contact channels (Telegram HR and Google Maps), and end-to-end application tracking.",
+        km: "វេទិកាស្វែងរកការងារទូទៅច្រើនតែធ្វើឱ្យនិស្សិតមិនដឹងច្បាស់ថាក្រុមហ៊ុនរំពឹងអ្វី និងគ្មានព័ត៌មានបន្តក្រោយពេលដាក់ពាក្យ។ NextStep រៀបចំការជ្រើសរើសបុគ្គលិកជុំវិញបញ្ជីត្រៀមខ្លួនច្បាស់លាស់ ក្រុមហ៊ុនដែលបានផ្ទៀងផ្ទាត់ បណ្តាញទាក់ទង Telegram/Google Maps និងការតាមដានពាក្យស្នើសុំ។",
+        ko: "일반 채용 게시판은 학생이 기업 요구 수준을 파악하기 어렵고 지원 후 진행 상황도 알기 힘듭니다. NextStep은 투명한 준비 체크리스트, 인증된 기업 프로필, 텔레그램 HR·구글 지도 연결, 지원 단계 추적으로 채용 과정을 구조화합니다.",
+      },
+      roles: [
+        {
+          title: { en: "For Candidates", km: "សម្រាប់បេក្ខជន", ko: "구직자용" },
+          features: [
+            { en: "Filter roles by location, type, and level with Cards and Split Inspector views plus ⌘K search", km: "ចម្រោះការងារតាមទីតាំង ប្រភេទ និងកម្រិត ជាមួយទម្រង់ Cards, Split Inspector និងស្វែងរក ⌘K", ko: "지역·유형·레벨 필터, 카드/분할 인스펙터 뷰, ⌘K 단축키 검색" },
+            { en: "Interactive 5-stage career readiness guide and milestone checklists", km: "ការណែនាំត្រៀមខ្លួនអាជីព ៥ ដំណាក់កាល និងបញ្ជីគោលដៅ", ko: "대화형 5단계 커리어 준비 가이드 및 마일스톤 체크리스트" },
+            { en: "PDF CV upload, validation, preview, and one-click attach (up to 5 MB)", km: "បង្ហោះ ផ្ទៀងផ្ទាត់ មើលសាកល្បង និងភ្ជាប់ CV PDF (រហូតដល់ 5 MB)", ko: "최대 5MB PDF 이력서 업로드, 검증, 미리보기 및 원클릭 첨부" },
+            { en: "Live status tracking (SUBMITTED → IN_REVIEW → INTERVIEW → HIRED/REJECTED) with withdraw option", km: "តាមដានស្ថានភាពពាក្យស្នើសុំផ្ទាល់ និងអាចដកពាក្យវិញបាន", ko: "실시간 지원 상태 추적 및 지원 철회 기능" },
+          ],
+        },
+        {
+          title: { en: "For Employers", km: "សម្រាប់និយោជក", ko: "기업용" },
+          features: [
+            { en: "SaaS portal with verification status, active roles, custom logo upload, and applicant pipeline metrics", km: "ផ្ទាំងគ្រប់គ្រង SaaS ជាមួយស្ថានភាពផ្ទៀងផ្ទាត់ រូបសញ្ញាក្រុមហ៊ុន និងស្ថិតិបេក្ខជន", ko: "인증 상태, 활성 공고, 로고 업로드, 지원 파이프라인 지표를 담은 SaaS 포털" },
+            { en: "Full job CRUD with salary ranges, readiness criteria, Telegram HR links, and Google Maps interview URLs", km: "បង្កើត កែ លុបការងារ ជាមួយកម្រិតប្រាក់ខែ លក្ខខណ្ឌ និងតំណ Telegram/Google Maps", ko: "급여 범위, 준비 기준, 텔레그램 HR, 구글 지도 면접 링크 포함 공고 CRUD" },
+            { en: "Applicant filtering, inline PDF CV previews, review notes, and stage updates", km: "ចម្រោះបេក្ខជន មើល CV PDF ផ្ទាល់ កំណត់ចំណាំ និងប្តូរដំណាក់កាល", ko: "지원자 필터링, 인라인 PDF 이력서 미리보기, 메모 및 단계 변경" },
+            { en: "Interactive ApexCharts funnel, reachability, and applicants-per-job dashboards", km: "តារាងវិភាគ ApexCharts សម្រាប់ funnel និងចំនួនបេក្ខជនតាមការងារ", ko: "ApexCharts 기반 채용 퍼널, 연락 가능률, 공고별 지원자 분석" },
+          ],
+        },
+        {
+          title: { en: "For Administrators", km: "សម្រាប់អ្នកគ្រប់គ្រង", ko: "관리자용" },
+          features: [
+            { en: "Approve or reject employer verification requests with review notes", km: "អនុម័ត ឬបដិសេធសំណើផ្ទៀងផ្ទាត់ក្រុមហ៊ុនដោយមានកំណត់ចំណាំ", ko: "메모를 포함한 기업 인증 요청 승인 및 반려" },
+            { en: "Moderate candidate safety reports, toggle featured listings, and manage user accounts", km: "ត្រួតពិនិត្យរបាយការណ៍សុវត្ថិភាព ការងារពិសេស និងគណនីអ្នកប្រើ", ko: "구직자 안전 신고 처리, 추천 공고 관리, 사용자 계정 관리" },
+            { en: "Platform-wide breakdown charts powered by ApexCharts", km: "តារាងស្ថិតិទូទាំងវេទិកាដោយ ApexCharts", ko: "ApexCharts 기반 플랫폼 전체 현황 차트" },
+          ],
+        },
+      ],
+      technical: [
+        {
+          title: { en: "Cookie-JWT Auth & Validation", km: "ការផ្ទៀងផ្ទាត់ Cookie-JWT និងការត្រួតពិនិត្យ", ko: "쿠키 JWT 인증 및 검증" },
+          body: {
+            en: "Spring Security hashes passwords with BCrypt and issues signed HttpOnly JWT session cookies alongside strict client/server validators for PDF uploads, company logos, Telegram handles, and Google Maps links.",
+            km: "Spring Security ការពារពាក្យសម្ងាត់ដោយ BCrypt និងប្រើ HttpOnly JWT cookie ព្រមទាំងការផ្ទៀងផ្ទាត់ PDF រូបសញ្ញា តំណ Telegram និង Google Maps។",
+            ko: "Spring Security가 BCrypt 해싱과 서명된 HttpOnly JWT 쿠키 세션을 발급하며, PDF·로고 업로드와 텔레그램·구글 지도 URL을 엄격히 검증합니다.",
+          },
+        },
+        {
+          title: { en: "Versioned Schema & Dual Dev Profiles", km: "រចនាសម្ព័ន្ធទិន្នន័យ និងទម្រង់អភិវឌ្ឍន៍ពីរ", ko: "버전 관리 스키마 및 이중 개발 프로필" },
+          body: {
+            en: "Flyway migrations (V1–V4) evolve the relational model cleanly across PostgreSQL 16 (Docker Compose) and a zero-Docker H2 PostgreSQL-mode development profile.",
+            km: "Flyway migrations (V1–V4) គ្រប់គ្រងរចនាសម្ព័ន្ធទិន្នន័យលើ PostgreSQL 16 និងទម្រង់ H2 ដោយមិនចាំបាច់ប្រើ Docker។",
+            ko: "Flyway 마이그레이션(V1~V4)이 Docker PostgreSQL 16과 무설치 H2 PostgreSQL 호환 개발 프로필 모두를 일관되게 관리합니다.",
+          },
+        },
+        {
+          title: { en: "Hiring Funnel Analytics", km: "ការវិភាគដំណើរការជ្រើសរើសបុគ្គលិក", ko: "채용 퍼널 분석" },
+          body: {
+            en: "Vue 3 + Pinia stores feed ApexCharts visualizations showing candidate funnel conversion, Telegram/map reachability coverage, and per-role applicant velocity.",
+            km: "Vue 3 + Pinia ភ្ជាប់ទិន្នន័យទៅ ApexCharts ដើម្បីបង្ហាញការផ្លាស់ប្តូរដំណាក់កាល និងចំនួនបេក្ខជនតាមការងារ។",
+            ko: "Vue 3·Pinia 스토어가 ApexCharts 시각화에 연동되어 지원자 퍼널 전환율, 텔레그램·지도 제공률, 공고별 지원 추이를 보여줍니다.",
+          },
+        },
+      ],
+      stackGroups: [
+        { title: { en: "Frontend", km: "Frontend", ko: "프론트엔드" }, items: ["Vue 3", "TypeScript", "Vite", "Pinia", "Tailwind CSS", "HeroUI", "ApexCharts"] },
+        { title: { en: "Backend & Data", km: "Backend និងទិន្នន័យ", ko: "백엔드 및 데이터" }, items: ["Java", "Spring Boot", "Spring Security", "PostgreSQL", "Flyway", "REST APIs"] },
+        { title: { en: "Tooling & Infra", km: "ឧបករណ៍ និងហេដ្ឋារចនាសម្ព័ន្ធ", ko: "도구 및 인프라" }, items: ["Docker", "Docker Compose", "Git", "GitHub"] },
+      ],
+      mentors: [],
+    },
+    thumbnail: "/images/projects/nextstep.webp",
+    art: "career",
+    github: "https://github.com/HornVanhong/find_job",
+    demo: null,
+  },
+  {
+    slug: "resort-booking-cambodia",
+    title: "Resort Booking Cambodia",
+    category: {
+      en: "Bilingual Multi-Resort Marketplace",
+      km: "វេទិកាទីផ្សារកក់រីសតច្រើនកន្លែងពីរភាសា",
+      ko: "이중 언어 다중 리조트 예약 마켓플레이스",
+    },
+    filters: ["web"],
+    description: {
+      en: "A bilingual (Khmer and English) multi-resort marketplace designed for Cambodia with pay-at-property booking. The completed public UI delivers responsive discovery, category browsing, and filtered resort search tested with Playwright and axe-core, backed by a Spring Boot 3 and PostgreSQL foundation.",
+      km: "វេទិកាទីផ្សារកក់រីសតច្រើនកន្លែងជាពីរភាសា (ខ្មែរ និងអង់គ្លេស) សម្រាប់ប្រទេសកម្ពុជាដោយបង់ប្រាក់នៅទីតាំង។ ផ្នែក UI សាធារណៈដែលបានបញ្ចប់ផ្តល់ការស្វែងរក និងចម្រោះរីសតបានយ៉ាងល្អ ផ្ទៀងផ្ទាត់ដោយ Playwright និង axe-core លើមូលដ្ឋាន Spring Boot 3 និង PostgreSQL។",
+      ko: "캄보디아를 위한 크메르어·영어 이중 언어 다중 리조트 마켓플레이스입니다. 현장 결제 모델을 기반으로 하며, Playwright와 axe-core 검증을 마친 반응형 탐색·카테고리·필터 검색 UI와 Spring Boot 3·PostgreSQL 백엔드 기반을 갖추고 있습니다.",
+    },
+    stack: ["Angular 21", "TypeScript", "Tailwind CSS", "Java", "Spring Boot", "PostgreSQL", "Docker", "REST APIs"],
+    highlights: [
+      { en: "Bilingual KM / EN UI", km: "ចំណុចប្រទាក់ខ្មែរ និងអង់គ្លេស", ko: "크메르어·영어 이중 언어 UI" },
+      { en: "Accessible Design System", km: "ប្រព័ន្ធរចនាងាយស្រួលប្រើ", ko: "접근성 검증 디자인 시스템" },
+      { en: "Pay-at-Property Model", km: "គំរូបង់ប្រាក់នៅរីសត", ko: "현장 결제 예약 모델" },
+      { en: "Spec-Driven Phases", km: "ការអភិវឌ្ឍតាមឯកសារបញ្ជាក់", ko: "명세 기반 단계적 개발" },
+    ],
+    flow: [
+      { en: "Switch between English and Khmer across the homepage and resort discovery views", km: "ប្តូរភាសារវាងអង់គ្លេស និងខ្មែរលើទំព័រដើម និងទំព័រស្វែងរករីសត", ko: "홈 및 리조트 탐색 화면 전반에서 영어·크메르어 전환" },
+      { en: "Explore destinations like Koh Rong, Kampot, Siem Reap, Kep, and Mondulkiri via category rails", km: "ស្វែងរកគោលដៅដូចជា កោះរ៉ុង កំពត សៀមរាប កែប និងមណ្ឌលគិរី", ko: "코롱, 캄폿, 씨엠립, 켑, 몬둘키리 등 지역 및 테마별 탐색" },
+      { en: "Filter stays by destination, stay type, check-in/out dates, guests, and price sorting", km: "ចម្រោះរីសតតាមទីតាំង ប្រភេទកន្លែងស្នាក់ កាលបរិច្ឆេទ ចំនួនភ្ញៀវ និងតម្លៃ", ko: "목적지, 숙소 유형, 체크인·아웃 날짜, 인원, 가격 정렬 필터링" },
+      { en: "Planned next phase: owner dashboards, live room inventory, and transactional booking API", km: "ជំហានបន្ទាប់៖ ផ្ទាំងម្ចាស់រីសត ស្តុកបន្ទប់ផ្ទាល់ និង API កក់បន្ទប់", ko: "후속 단계 예정: 업주 대시보드, 실시간 객실 재고, 트랜잭션 예약 API" },
+    ],
+    note: {
+      en: "Phase 1 and Phase 2A public UI are complete using local mock data; backend booking, owner, and admin flows are scaffolded and planned.",
+      km: "UI សាធារណៈដំណាក់កាលទី 1 និង 2A បានបញ្ចប់ដោយប្រើទិន្នន័យសាកល្បង ចំណែក backend កក់បន្ទប់ ម្ចាស់រីសត និង admin កំពុងរៀបចំបន្ត។",
+      ko: "Phase 1 및 Phase 2A 공개 UI는 로컬 목업 데이터로 완료되었으며, 예약·업주·관리자 백엔드 워크플로는 스캐폴드 및 설계 단계입니다.",
+    },
+    caseStudy: {
+      tagline: {
+        en: "Find your own kind of paradise across Cambodia.",
+        km: "ស្វែងរកកន្លែងសម្រាកលំហែក្នុងក្តីស្រមៃរបស់អ្នកនៅកម្ពុជា។",
+        ko: "캄보디아 곳곳에서 나만의 휴양지를 찾아보세요.",
+      },
+      context: {
+        en: "Phase 1 & 2A Complete · Modular Monolith Blueprint",
+        km: "ដំណាក់កាលទី 1 និង 2A បញ្ចប់ · ស្ថាបត្យកម្ម Modular Monolith",
+        ko: "Phase 1 & 2A 완료 · 모듈러 모놀리스 기반",
+      },
+      problem: {
+        en: "Many Cambodian resorts rely on chat messages for inquiries, leaving travelers without unified bilingual discovery or transparent USD nightly pricing. Resort Booking Cambodia starts with a verified, accessible bilingual storefront and pairs it with strict specification-driven backend planning for safe room inventory.",
+        km: "រីសតជាច្រើននៅកម្ពុជាពឹងផ្អែកលើការជជែកតាមសារ ដែលធ្វើឱ្យភ្ញៀវពិបាកស្វែងរកព័ត៌មានជាពីរភាសា និងតម្លៃ USD ច្បាស់លាស់។ គម្រោងនេះចាប់ផ្តើមពី UI ពីរភាសាដែលបានផ្ទៀងផ្ទាត់ ជាមួយផែនការ backend ច្បាស់លាស់។",
+        ko: "캄보디아의 많은 리조트가 메신저 문의에 의존해 통합된 이중 언어 검색과 투명한 USD 요금 비교가 어렵습니다. Resort Booking Cambodia는 검증된 접근성 기반 이중 언어 UI와 명세 주도 백엔드 설계로 이를 해결합니다.",
+      },
+      roles: [
+        {
+          title: { en: "Completed: Public Discovery & Listing", km: "បានបញ្ចប់៖ ការស្វែងរក និងបញ្ជីរីសត", ko: "완료: 공개 탐색 및 리스팅" },
+          features: [
+            { en: "Editorial tropical homepage with ambient hero, destination cards, and category rail", km: "ទំព័រដើមបែបរីសតទំនើប ជាមួយកាតគោលដៅ និងរបារប្រភេទកន្លែងស្នាក់", ko: "앰비언트 히어로, 지역 카드, 카테고리 레일을 갖춘 에디토리얼 홈" },
+            { en: "Full bilingual English and Khmer localization with segmented language switcher", km: "គាំទ្រភាសាអង់គ្លេស និងខ្មែរពេញលេញជាមួយប៊ូតុងប្តូរភាសា", ko: "세그먼트 언어 전환기를 통한 영어·크메르어 완전 지원" },
+            { en: "Multi-filter search listing with date validation, mobile filter drawer, skeleton loaders, and pagination", km: "បញ្ជីស្វែងរកចម្រោះច្រើនលក្ខខណ្ឌ ជាមួយការផ្ទៀងផ្ទាត់កាលបរិច្ឆេទ និង drawer លើទូរស័ព្ទ", ko: "날짜 검증, 모바일 필터 드로어, 스켈레톤 로더, 페이지네이션 지원 검색" },
+            { en: "Motion/depth micro-interactions and semantic design tokens inspired by shadcn/ui", km: "ចលនា micro-interaction និង semantic design tokens ស្របតាម shadcn/ui", ko: "시맨틱 디자인 토큰 및 모션·깊이감 마이크로 인터랙션 적용" },
+          ],
+        },
+        {
+          title: { en: "Planned: Owner & Admin Workflows", km: "គ្រោងបន្ត៖ ម្ចាស់រីសត និង Admin", ko: "예정: 업주 및 관리자 워크플로" },
+          features: [
+            { en: "Spring Boot 3 + Spring Security modular monolith scaffold with PostgreSQL and Flyway", km: "គ្រោង backend Spring Boot 3 + Spring Security ជាមួយ PostgreSQL និង Flyway", ko: "PostgreSQL·Flyway 기반 Spring Boot 3·Spring Security 모듈러 모놀리스 스캐폴드" },
+            { en: "Property onboarding, room inventory management, and instant confirmation on transactional reservation", km: "ការចុះបញ្ជីរីសត ការគ្រប់គ្រងបន្ទប់ និងការបញ្ជាក់ការកក់ដោយសុវត្ថិភាព", ko: "숙소 등록, 객실 재고 관리, 트랜잭션 기반 즉시 확정 예약" },
+          ],
+        },
+      ],
+      technical: [
+        {
+          title: { en: "Angular 21 Signals & Reactive Forms", km: "Angular 21 Signals និង Reactive Forms", ko: "Angular 21 시그널 및 리액티브 폼" },
+          body: {
+            en: "Built with standalone Angular 21 components, Signals, RxJS, and Tailwind CSS, handling query recovery, invalid date ranges, and smooth responsive layouts from 375px to 1440px.",
+            km: "បង្កើតដោយ Angular 21 standalone components, Signals, RxJS និង Tailwind CSS ដែលឆ្លើយតបបានល្អពី 375px ដល់ 1440px។",
+            ko: "독립형 Angular 21 컴포넌트, Signals, RxJS, Tailwind CSS로 잘못된 쿼리 복구, 날짜 검증, 375px~1440px 반응형 레이아웃을 구현했습니다.",
+          },
+        },
+        {
+          title: { en: "Traceable QA & Accessibility", km: "ការផ្ទៀងផ្ទាត់គុណភាព និង Accessibility", ko: "추적 가능한 QA 및 접근성" },
+          body: {
+            en: "Every approved requirement maps to test cases verified with Vitest unit tests, bilingual Playwright E2E suites, and automated axe-core accessibility audits.",
+            km: "តម្រូវការនីមួយៗត្រូវបានភ្ជាប់ទៅករណីតេស្ត ដែលផ្ទៀងផ្ទាត់ដោយ Vitest, Playwright E2E ពីរភាសា និង axe-core។",
+            ko: "승인된 요구사항을 테스트 케이스와 연결해 Vitest 단위 테스트, 이중 언어 Playwright E2E, axe-core 접근성 검사로 검증했습니다.",
+          },
+        },
+      ],
+      stackGroups: [
+        { title: { en: "Frontend", km: "Frontend", ko: "프론트엔드" }, items: ["Angular 21", "TypeScript", "RxJS", "Tailwind CSS"] },
+        { title: { en: "Backend & Data", km: "Backend និងទិន្នន័យ", ko: "백엔드 및 데이터" }, items: ["Java", "Spring Boot", "Spring Security", "PostgreSQL", "Flyway", "REST APIs"] },
+        { title: { en: "Testing & Infra", km: "ការធ្វើតេស្ត និងហេដ្ឋារចនាសម្ព័ន្ធ", ko: "테스트 및 인프라" }, items: ["Vitest", "Playwright", "axe-core", "Docker", "Docker Compose"] },
+      ],
+      mentors: [],
+    },
+    thumbnail: "/images/projects/resort-booking.webp",
+    art: "resort",
+    github: "https://github.com/HornVanhong/resort_booking",
+    demo: null,
+  },
+  {
+    slug: "korealearn",
+    title: "KoreaLearn",
+    category: {
+      en: "Free AI Korean Learning Platform",
+      km: "វេទិកាសិក្សាភាសាកូរ៉េដោយ AI ឥតគិតថ្លៃ",
+      ko: "무료 AI 한국어 학습 플랫폼",
+    },
+    filters: ["ai", "web"],
+    description: {
+      en: "A free Korean language learning platform built for English and Khmer speakers. Combines Hangul mastery, categorized vocabulary and dictionary lookup, grammar lessons, TOPIK practice and quizzes, SM-2 spaced repetition flashcards, oral speaking practice, TTS audio, and a Gemini-powered AI Korean tutor.",
+      km: "វេទិកាសិក្សាភាសាកូរ៉េឥតគិតថ្លៃសម្រាប់អ្នកនិយាយភាសាអង់គ្លេស និងខ្មែរ។ រួមបញ្ចូលការរៀនអក្សរ Hangul វាក្យសព្ទ និងវចនានុក្រម មេរៀនវេយ្យាករណ៍ លំហាត់ TOPIK ប័ណ្ណពាក្យ SM-2 ការហាត់និយាយ សំឡេង TTS និងជំនួយការ AI ភាសាកូរ៉េដោយ Gemini។",
+      ko: "영어·크메르어 사용자를 위한 무료 한국어 학습 플랫폼입니다. 한글 익히기, 어휘·사전 검색, 문법 레슨, TOPIK 연습 및 퀴즈, SM-2 간격 반복 플래시카드, 말하기 연습, TTS 오디오, Gemini 기반 AI 한국어 튜터를 결합했습니다.",
+    },
+    stack: ["Next.js", "React", "TypeScript", "Tailwind CSS", "PostgreSQL", "Prisma", "Gemini API"],
+    highlights: [
+      { en: "AI Tutor (Teacher Seon)", km: "គ្រូ AI (Teacher Seon)", ko: "AI 한국어 튜터 (Teacher Seon)" },
+      { en: "SM-2 SRS Flashcards", km: "ប័ណ្ណពាក្យ SM-2 SRS", ko: "SM-2 간격 반복 플래시카드" },
+      { en: "EN / KM Explanations", km: "ការពន្យល់ជាអង់គ្លេស និងខ្មែរ", ko: "영어·크메르어 이중 설명" },
+      { en: "TOPIK & Speaking Prep", km: "ត្រៀម TOPIK និងការនិយាយ", ko: "TOPIK 및 말하기 대비" },
+    ],
+    flow: [
+      { en: "Learn Hangul fundamentals, numbers, and daily conversations with English and Khmer support", km: "រៀនអក្សរ Hangul លេខ និងការសន្ទនាប្រចាំថ្ងៃជាមួយការពន្យល់អង់គ្លេស និងខ្មែរ", ko: "영어·크메르어 설명과 함께 한글 기초, 숫자, 일상 회화 학습" },
+      { en: "Explore categorized vocabulary, dictionary lookup, grammar patterns, and TOPIK sentences", km: "រុករកវាក្យសព្ទ វចនានុក្រម ទម្រង់វេយ្យាករណ៍ និងប្រយោគ TOPIK", ko: "어휘, 사전 검색, 문법 패턴, TOPIK 문장 학습" },
+      { en: "Review words with SM-2 spaced repetition flashcards and audio pronunciation via TTS API", km: "រំលឹកពាក្យដោយប័ណ្ណពាក្យ SM-2 និងស្តាប់ការបញ្ចេញសំឡេងតាម TTS API", ko: "SM-2 간격 반복 플래시카드와 TTS 발음 오디오로 복습" },
+      { en: "Test knowledge across grammar, listening, vocabulary quizzes, and oral speaking topics", km: "សាកល្បងចំណេះដឹងតាមលំហាត់វេយ្យាករណ៍ ការស្តាប់ វាក្យសព្ទ និងការនិយាយ", ko: "문법·듣기·어휘 퀴즈 및 말하기 주제로 실력 점검" },
+      { en: "Chat and receive instant sentence grading from the Gemini-powered AI Korean tutor", km: "ជជែក និងទទួលការកែប្រយោគភ្លាមៗពីគ្រូ AI ភាសាកូរ៉េ Gemini", ko: "Gemini 기반 AI 튜터와 대화하고 실시간 문장 첨삭 받기" },
+    ],
+    note: null,
+    caseStudy: {
+      tagline: {
+        en: "From Hangul basics to TOPIK practice — free for English and Khmer learners.",
+        km: "ពីមូលដ្ឋាន Hangul រហូតដល់ការត្រៀមប្រឡង TOPIK ឥតគិតថ្លៃសម្រាប់អ្នករៀនខ្មែរ និងអង់គ្លេស។",
+        ko: "한글 기초부터 TOPIK 대비까지 — 영어·크메르어 학습자를 위한 무료 플랫폼.",
+      },
+      problem: {
+        en: "Quality Korean learning tools rarely provide Khmer explanations, and most bundle TOPIK prep, flashcards, and speaking practice behind paid subscriptions. KoreaLearn unifies structured lessons, bilingual dictionary search, spaced repetition, and AI sentence feedback in one open, zero-paywall app.",
+        km: "ឧបករណ៍សិក្សាភាសាកូរ៉េដែលមានគុណភាពកម្រមានការពន្យល់ជាភាសាខ្មែរ ហើយភាគច្រើនតម្រូវឱ្យបង់ប្រាក់ប្រចាំខែ។ KoreaLearn រួមបញ្ចូលមេរៀន វចនានុក្រម ប័ណ្ណពាក្យរំលឹក និងការកែប្រយោគដោយ AI ក្នុងកម្មវិធីតែមួយដោយឥតគិតថ្លៃ។",
+        ko: "양질의 한국어 학습 서비스 중 크메르어 설명을 지원하는 곳은 드물고 대부분 유료 구독이 필요합니다. KoreaLearn은 체계적인 레슨, 사전, 간격 반복 복습, AI 문장 피드백을 무료로 한곳에 모았습니다.",
+      },
+      rolesKind: "interfaces",
+      roles: [
+        {
+          title: { en: "Foundations & Reference", km: "មូលដ្ឋាន និងឯកសារយោង", ko: "기초 및 사전" },
+          features: [
+            { en: "Hangul basics, Korean numbers, daily conversations, and interactive word-of-the-day dashboard", km: "អក្សរ Hangul លេខកូរ៉េ ការសន្ទនាប្រចាំថ្ងៃ និងពាក្យប្រចាំថ្ងៃលើផ្ទាំងគ្រប់គ្រង", ko: "한글, 숫자, 일상 회화, 오늘의 단어 대시보드" },
+            { en: "Dictionary lookup route backed by Next.js API endpoints and PostgreSQL/Prisma", km: "ទំព័រស្វែងរកវចនានុក្រមភ្ជាប់ជាមួយ Next.js API និង PostgreSQL/Prisma", ko: "Next.js API와 PostgreSQL/Prisma 기반 사전 검색 기능" },
+            { en: "TOPIK sentence study cards with bilingual English and Khmer meanings", km: "កាតសិក្សាប្រយោគ TOPIK ជាមួយអត្ថន័យអង់គ្លេស និងខ្មែរ", ko: "영어·크메르어 뜻이 포함된 TOPIK 문장 카드" },
+          ],
+        },
+        {
+          title: { en: "Practice, Quizzes & Progress", km: "ការអនុវត្ត លំហាត់ និងវឌ្ឍនភាព", ko: "연습, 퀴즈 및 진도" },
+          features: [
+            { en: "Grammar, listening, and vocabulary quiz routes with XP, levels, streaks, and leaderboard models", km: "លំហាត់វេយ្យាករណ៍ ការស្តាប់ និងវាក្យសព្ទ ជាមួយ XP កម្រិត និងកំណត់ត្រាសិក្សា", ko: "문법·듣기·어휘 퀴즈 및 XP, 레벨, 연속 학습, 리더보드 모델" },
+            { en: "Spaced repetition flashcard review flow built on SM-2 scheduling", km: "ប្រព័ន្ធរំលឹកប័ណ្ណពាក្យដោយប្រើវិធីសាស្ត្រ SM-2", ko: "SM-2 스케줄링 기반 간격 반복 플래시카드 복습" },
+            { en: "Oral speaking test practice with illustrated prompts and pronunciation view", km: "ការហាត់និយាយតាមប្រធានបទ ជាមួយរូបភាពជំនួយ និងទំព័រហាត់បញ្ចេញសំឡេង", ko: "시각 자료 기반 말하기 연습 및 발음 화면" },
+          ],
+        },
+        {
+          title: { en: "AI Korean Tutor & Grading", km: "គ្រូ AI និងការកែប្រយោគ", ko: "AI 한국어 튜터 및 첨삭" },
+          features: [
+            { en: "Conversational AI chat endpoint (/api/ai) powered by Gemini for learner Q&A", km: "មុខងារជជែកជាមួយ AI (/api/ai) ដំណើរការដោយ Gemini សម្រាប់សួរសំណួរ", ko: "Gemini 기반 질문·대화용 AI 튜터 엔드포인트 (/api/ai)" },
+            { en: "Dedicated sentence grading API (/api/ai/grade-sentence) for instant writing feedback", km: "API កែប្រយោគ (/api/ai/grade-sentence) ផ្តល់មតិកែលម្អភ្លាមៗ", ko: "실시간 작문 피드백용 문장 첨삭 API (/api/ai/grade-sentence)" },
+            { en: "Text-to-speech endpoint (/api/tts) supporting listening and pronunciation review", km: "API បម្លែងអត្ថបទជាសំឡេង (/api/tts) សម្រាប់ការស្តាប់ និងបញ្ចេញសំឡេង", ko: "듣기·발음 복습을 지원하는 TTS 엔드포인트 (/api/tts)" },
+          ],
+        },
+      ],
+      technical: [
+        {
+          title: { en: "Structured Relational Curriculum", km: "មូលដ្ឋានទិន្នន័យមេរៀនមានរចនាសម្ព័ន្ធ", ko: "구조화된 관계형 학습 데이터" },
+          body: {
+            en: "Prisma models connect Users, Vocabulary, Grammar, Lessons, Quizzes, QuizQuestions, Progress, Flashcards, PronunciationRecords, Achievements, and AIChats on PostgreSQL.",
+            km: "Prisma ភ្ជាប់ទំនាក់ទំនងរវាង Users, Vocabulary, Grammar, Lessons, Quizzes, Progress, Flashcards, Achievements និង AIChats លើ PostgreSQL។",
+            ko: "Prisma 스키마로 사용자, 어휘, 문법, 레슨, 퀴즈, 학습 진도, 플래시카드, 발음 기록, 업적, AI 대화를 PostgreSQL에 구조화했습니다.",
+          },
+        },
+        {
+          title: { en: "Modern App Router State & Motion", km: "ការគ្រប់គ្រង State និងចលនាលើ App Router", ko: "App Router 상태 관리 및 모션" },
+          body: {
+            en: "Pairs Next.js 15 (React 19) with TanStack Query for server data, Zustand for lightweight client state, Tailwind CSS v4, and Framer Motion transitions.",
+            km: "ប្រើ Next.js 15 (React 19) ជាមួយ TanStack Query, Zustand, Tailwind CSS v4 និងចលនា Framer Motion។",
+            ko: "Next.js 15(React 19)에 TanStack Query, Zustand, Tailwind CSS v4, Framer Motion을 조합해 매끄러운 학습 경험을 구성했습니다.",
+          },
+        },
+      ],
+      stackGroups: [
+        { title: { en: "Frontend", km: "Frontend", ko: "프론트엔드" }, items: ["Next.js", "React", "TypeScript", "Tailwind CSS", "TanStack Query", "Zustand", "Framer Motion"] },
+        { title: { en: "Backend & Data", km: "Backend និងទិន្នន័យ", ko: "백엔드 및 데이터" }, items: ["PostgreSQL", "Prisma", "REST APIs"] },
+        { title: { en: "AI & Audio", km: "AI និងសំឡេង", ko: "AI 및 오디오" }, items: ["Gemini API", "TTS API"] },
+      ],
+      mentors: [],
+    },
+    thumbnail: "/images/projects/korealearn.webp",
+    art: "korean",
+    github: "https://github.com/HornVanhong/Korea-Learn",
+    demo: null,
+  },
+  {
+    slug: "khmer-wedding-platform",
+    title: "Khmer Wedding Platform",
+    category: {
+      en: "Digital Wedding Invitation Platform",
+      km: "វេទិកាធៀបការឌីជីថលខ្មែរ",
+      ko: "디지털 크메르 웨딩 청첩장 플랫폼",
+    },
+    filters: ["web"],
+    description: {
+      en: "A Cambodian-first multi-tenant platform architecture for creating, customizing, and sharing mobile-first digital wedding invitations via /w/{slug} links and QR codes. Features an approved MVP specification, PostgreSQL schema migration, REST API contract, and a Vue 3 + TypeScript frontend starter.",
+      km: "ស្ថាបត្យកម្មវេទិកាបង្កើត កែសម្រួល និងចែករំលែកធៀបការឌីជីថលសម្រាប់កម្ពុជា តាមរយៈតំណ /w/{slug} និង QR code។ មានឯកសារបញ្ជាក់ MVP ដែលបានអនុម័ត រចនាសម្ព័ន្ធ PostgreSQL កិច្ចសន្យា REST API និងគម្រោងចាប់ផ្តើម Vue 3 + TypeScript។",
+      ko: "/w/{slug} 링크와 QR 코드로 모바일 최적화 디지털 웨딩 청첩장을 만들고 공유하는 캄보디아 특화 멀티테넌트 플랫폼입니다. 승인된 MVP 명세서, PostgreSQL 초기 마이그레이션, REST API 설계, Vue 3·TypeScript 스타터를 갖추고 있습니다.",
+    },
+    stack: ["Vue 3", "TypeScript", "Tailwind CSS", "Java", "Spring Boot", "PostgreSQL", "REST APIs"],
+    highlights: [
+      { en: "Live Visual Editor Spec", km: "ឯកសារ Live Visual Editor", ko: "실시간 비주얼 에디터 설계" },
+      { en: "Open & Invite-Only RSVP", km: "RSVP បើកចំហ និងតាមតំណអញ្ជើញ", ko: "공개·초대 전용 RSVP" },
+      { en: "3 Template Themes", km: "ទម្រង់រចនា ៣ ប្រភេទ", ko: "3종 템플릿 테마" },
+      { en: "Khmer / English Support", km: "គាំទ្រភាសាខ្មែរ និងអង់គ្លេស", ko: "크메르어·영어 지원" },
+    ],
+    flow: [
+      { en: "Choose from Luxury Champagne, Khmer Traditional, or Modern Minimalist templates", km: "ជ្រើសរើសទម្រង់ Luxury Champagne, Khmer Traditional ឬ Modern Minimalist", ko: "럭셔리 샴페인, 크메르 전통, 모던 미니멀 템플릿 중 선택" },
+      { en: "Customize cover, story, schedule, venue map, and gallery in a live visual editor with autosave", km: "កែសម្រួលក្រប រឿងរ៉ាវ កាលវិភាគ ទីតាំង និងរូបភាពក្នុងកម្មវិធីកែផ្ទាល់ជាមួយ autosave", ko: "자동 저장되는 실시간 비주얼 에디터에서 커버·스토리·일정·장소·갤러리 편집" },
+      { en: "Publish immutable snapshots to /w/{slug} URLs formatted for Cambodia time (Asia/Phnom_Penh)", km: "បោះពុម្ពទំព័រ /w/{slug} ដោយបង្ហាញម៉ោងកម្ពុជា (Asia/Phnom_Penh)", ko: "캄보디아 시간대(Asia/Phnom_Penh) 기준 /w/{slug} 스냅샷 발행" },
+      { en: "Share links or QR codes via Telegram and Messenger with open or token-gated RSVP modes", km: "ចែករំលែកតំណ ឬ QR code តាម Telegram/Messenger ជាមួយ RSVP បើកចំហ ឬប្រើ token", ko: "텔레그램·메신저로 링크/QR 공유 및 공개·토큰 기반 초대 전용 RSVP 운영" },
+    ],
+    note: {
+      en: "Architecture, database migrations, and MVP specification are approved; frontend starter is initialized and full implementation is planned.",
+      km: "ស្ថាបត្យកម្ម មូលដ្ឋានទិន្នន័យ និងឯកសារបញ្ជាក់ MVP បានអនុម័តរួច ហើយគម្រោង frontend ចាប់ផ្តើមបានរៀបចំសម្រាប់ការអនុវត្តបន្ត។",
+      ko: "아키텍처, DB 마이그레이션, MVP 명세서가 승인되었으며 프론트엔드 스타터가 구성된 단계입니다.",
+    },
+    caseStudy: {
+      tagline: {
+        en: "Mobile-first Khmer & English wedding invitations designed for Telegram and QR sharing.",
+        km: "ធៀបការឌីជីថលខ្មែរ និងអង់គ្លេសសម្រាប់ទូរស័ព្ទ ចែករំលែកតាម Telegram និង QR។",
+        ko: "텔레그램·QR 공유에 최적화된 크메르어·영어 모바일 웨딩 청첩장.",
+      },
+      context: {
+        en: "Approved MVP Spec · Schema & Starter Ready",
+        km: "ឯកសារបញ្ជាក់ MVP បានអនុម័ត · រចនាសម្ព័ន្ធ និង Starter រួចរាល់",
+        ko: "MVP 명세 승인 · 스키마 및 스타터 준비",
+      },
+      problem: {
+        en: "Traditional paper invitations are hard to update when schedules shift, while generic international templates miss Khmer typography, local ceremony schedules, and Telegram/QR sharing habits. This platform designs a reusable multi-tenant model separating wedding content from template presentation.",
+        km: "ធៀបការក្រដាសពិបាកកែប្រែពេលកាលវិភាគប្តូរ ចំណែកគំរូបរទេសទូទៅមិនសមស្របនឹងអក្សរខ្មែរ កម្មវិធីមង្គលការខ្មែរ និងការចែករំលែកតាម Telegram/QR ទេ។ គម្រោងនេះបំបែកទិន្នន័យមង្គលការចេញពីទម្រង់រចនាដើម្បីងាយប្រើឡើងវិញ។",
+        ko: "종이 청첩장은 일정 변경 시 수정이 어렵고 해외 템플릿은 크메르어 타이포그래피와 현지 예식 일정, 텔레그램·QR 공유 문화를 반영하기 어렵습니다. 이 플랫폼은 콘텐츠와 템플릿 렌더러를 분리한 멀티테넌트 구조로 설계했습니다.",
+      },
+      roles: [
+        {
+          title: { en: "Couples & Editors", km: "គូស្នេហ៍ និងអ្នកកែសម្រួល", ko: "예비부부 및 편집자" },
+          features: [
+            { en: "Live visual editor with split preview, debounced autosave, and optimistic concurrency checks", km: "កម្មវិធីកែផ្ទាល់ជាមួយ autosave និងការការពារការកែជាន់គ្នា", ko: "실시간 미리보기, 디바운스 자동 저장, 낙관적 동시성 제어 에디터" },
+            { en: "Editable sections for story, ceremony schedule, map links, gallery, and closing note", km: "ផ្នែករឿងរ៉ាវ កាលវិភាគពិធី ផែនទី រូបភាព និងសារបញ្ចប់", ko: "스토리, 예식 일정, 지도 링크, 갤러리, 감사 인사 편집" },
+            { en: "Explicit draft-vs-published snapshots so edits never alter the live invite prematurely", km: "រក្សាទុក snapshot រវាងសេចក្តីព្រាង និងការបោះពុម្ពជាក់ស្តែង", ko: "편집 중인 초안이 공개 청첩장을 덮어쓰지 않는 명시적 스냅샷 발행" },
+          ],
+        },
+        {
+          title: { en: "Guests & Privacy", km: "ភ្ញៀវ និងភាពឯកជន", ko: "하객 및 개인정보 보호" },
+          features: [
+            { en: "Two RSVP modes: OPEN for public sharing and INVITED_ONLY via unguessable guest tokens", km: "RSVP ពីររបៀប៖ បើកចំហ (OPEN) និងតាមតំណឯកជន (INVITED_ONLY)", ko: "공개(OPEN) 및 추측 불가능한 토큰 기반 초대 전용(INVITED_ONLY) RSVP" },
+            { en: "Private guest lists are never exposed publicly; unknown slugs return generic 404 responses", km: "បញ្ជីភ្ញៀវឯកជនមិនត្រូវបានបង្ហាញជាសាធារណៈឡើយ", ko: "비공개 하객 명단 보호 및 미발행 슬러그에 대한 일반 404 응답" },
+          ],
+        },
+      ],
+      technical: [
+        {
+          title: { en: "Template-Independent View Model", km: "ទម្រង់ទិន្នន័យឯករាជ្យពីរចនាបថ", ko: "템플릿 독립적 뷰 모델" },
+          body: {
+            en: "All three template keys (luxury-champagne, khmer-classic, modern-minimal) consume a single typed PublicWeddingInvitation contract with validated JSON theme options and zero arbitrary user HTML/CSS.",
+            km: "ទម្រង់រចនាទាំងបីប្រើកិច្ចសន្យាទិន្នន័យ PublicWeddingInvitation តែមួយ ជាមួយការកំណត់ JSON ដែលបានផ្ទៀងផ្ទាត់ និងមិនអនុញ្ញាតកូដ HTML/CSS សេរីឡើយ។",
+            ko: "3종 템플릿 키(luxury-champagne, khmer-classic, modern-minimal)가 검증된 JSON 설정과 단일 타입 뷰 모델을 공유하며 임의 HTML/CSS 입력을 차단합니다.",
+          },
+        },
+        {
+          title: { en: "Security & Multi-Tenant Design", km: "សន្តិសុខ និងការរចនា Multi-Tenant", ko: "보안 및 멀티테넌트 설계" },
+          body: {
+            en: "Role-scoped membership (OWNER, EDITOR, VIEWER) is verified per wedding on the backend, using random credential tokens rather than sequential IDs or phone numbers for private RSVPs.",
+            km: "សិទ្ធិសមាជិក (OWNER, EDITOR, VIEWER) ត្រូវបានផ្ទៀងផ្ទាត់តាមមង្គលការនីមួយៗ ហើយប្រើ token ចៃដន្យសម្រាប់ RSVP ឯកជន។",
+            ko: "웨딩별 멤버십 권한(OWNER, EDITOR, VIEWER)을 서버에서 검증하며, 비공개 RSVP에는 순차 ID나 전화번호 대신 랜덤 토큰을 사용합니다.",
+          },
+        },
+      ],
+      stackGroups: [
+        { title: { en: "Frontend Starter", km: "Frontend Starter", ko: "프론트엔드 스타터" }, items: ["Vue 3", "TypeScript", "Vite", "Pinia", "Tailwind CSS"] },
+        { title: { en: "Backend Blueprint", km: "Backend Blueprint", ko: "백엔드 설계" }, items: ["Java", "Spring Boot", "Spring Security", "PostgreSQL", "Flyway", "REST APIs"] },
+      ],
+      mentors: [],
+    },
+    thumbnail: "/images/projects/khmer-wedding.webp",
+    art: "wedding",
+    github: null,
+    demo: null,
+  },
 ];
 
 /** Every technology a project names: its card tags plus its full grouped stack. */
