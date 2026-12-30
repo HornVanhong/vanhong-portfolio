@@ -628,7 +628,7 @@ export const projects: Project[] = [
       km: "វេទិកាស្វែងរកការងារ ត្រៀមខ្លួន និងជ្រើសរើសបុគ្គលិកពេញលេញសម្រាប់និស្សិត អ្នកទើបបញ្ចប់ការសិក្សា និងក្រុមហ៊ុនដែលបានផ្ទៀងផ្ទាត់នៅកម្ពុជា។ ណែនាំបេក្ខជនពីការស្វែងរក ការរៀបចំខ្លួន ការបង្ហោះ CV PDF ការតាមដានពាក្យស្នើសុំ រហូតដល់ការវិភាគសម្រាប់និយោជក។",
       ko: "캄보디아 대학생·신입 구직자와 검증된 기업을 연결하는 풀스택 커리어 탐색·취업 준비·채용 플랫폼입니다. 탐색부터 준비, PDF 이력서 업로드, 지원 현황 추적, 텔레그램 HR 연결, 기업용 채용 분석까지 하나의 흐름으로 제공합니다.",
     },
-    stack: ["Vue 3", "TypeScript", "Tailwind CSS", "Java", "Spring Boot", "PostgreSQL", "Docker", "REST APIs"],
+    stack: ["Vue", "TypeScript", "Tailwind CSS", "Java", "Spring Boot", "PostgreSQL", "Docker", "REST APIs"],
     highlights: [
       { en: "5-Stage Career Journey", km: "ដំណើរអាជីព ៥ ដំណាក់កាល", ko: "5단계 커리어 여정" },
       { en: "Employer SaaS Analytics", km: "ការវិភាគសម្រាប់និយោជក", ko: "기업용 채용 분석 대시보드" },
@@ -709,7 +709,7 @@ export const projects: Project[] = [
         },
       ],
       stackGroups: [
-        { title: { en: "Frontend", km: "Frontend", ko: "프론트엔드" }, items: ["Vue 3", "TypeScript", "Vite", "Pinia", "Tailwind CSS", "HeroUI", "ApexCharts"] },
+        { title: { en: "Frontend", km: "Frontend", ko: "프론트엔드" }, items: ["Vue", "TypeScript", "Vite", "Pinia", "Tailwind CSS", "HeroUI", "ApexCharts"] },
         { title: { en: "Backend & Data", km: "Backend និងទិន្នន័យ", ko: "백엔드 및 데이터" }, items: ["Java", "Spring Boot", "Spring Security", "PostgreSQL", "Flyway", "REST APIs"] },
         { title: { en: "Tooling & Infra", km: "ឧបករណ៍ និងហេដ្ឋារចនាសម្ព័ន្ធ", ko: "도구 및 인프라" }, items: ["Docker", "Docker Compose", "Git", "GitHub"] },
       ],
@@ -734,7 +734,7 @@ export const projects: Project[] = [
       km: "វេទិកាទីផ្សារកក់រីសតច្រើនកន្លែងជាពីរភាសា (ខ្មែរ និងអង់គ្លេស) សម្រាប់ប្រទេសកម្ពុជាដោយបង់ប្រាក់នៅទីតាំង។ ផ្នែក UI សាធារណៈដែលបានបញ្ចប់ផ្តល់ការស្វែងរក និងចម្រោះរីសតបានយ៉ាងល្អ ផ្ទៀងផ្ទាត់ដោយ Playwright និង axe-core លើមូលដ្ឋាន Spring Boot 3 និង PostgreSQL។",
       ko: "캄보디아를 위한 크메르어·영어 이중 언어 다중 리조트 마켓플레이스입니다. 현장 결제 모델을 기반으로 하며, Playwright와 axe-core 검증을 마친 반응형 탐색·카테고리·필터 검색 UI와 Spring Boot 3·PostgreSQL 백엔드 기반을 갖추고 있습니다.",
     },
-    stack: ["Angular 21", "TypeScript", "Tailwind CSS", "Java", "Spring Boot", "PostgreSQL", "Docker", "REST APIs"],
+    stack: ["Angular", "TypeScript", "Tailwind CSS", "Java", "Spring Boot", "PostgreSQL", "Docker", "REST APIs"],
     highlights: [
       { en: "Bilingual KM / EN UI", km: "ចំណុចប្រទាក់ខ្មែរ និងអង់គ្លេស", ko: "크메르어·영어 이중 언어 UI" },
       { en: "Accessible Design System", km: "ប្រព័ន្ធរចនាងាយស្រួលប្រើ", ko: "접근성 검증 디자인 시스템" },
@@ -805,7 +805,7 @@ export const projects: Project[] = [
         },
       ],
       stackGroups: [
-        { title: { en: "Frontend", km: "Frontend", ko: "프론트엔드" }, items: ["Angular 21", "TypeScript", "RxJS", "Tailwind CSS"] },
+        { title: { en: "Frontend", km: "Frontend", ko: "프론트엔드" }, items: ["Angular", "TypeScript", "RxJS", "Tailwind CSS"] },
         { title: { en: "Backend & Data", km: "Backend និងទិន្នន័យ", ko: "백엔드 및 데이터" }, items: ["Java", "Spring Boot", "Spring Security", "PostgreSQL", "Flyway", "REST APIs"] },
         { title: { en: "Testing & Infra", km: "ការធ្វើតេស្ត និងហេដ្ឋារចនាសម្ព័ន្ធ", ko: "테스트 및 인프라" }, items: ["Vitest", "Playwright", "axe-core", "Docker", "Docker Compose"] },
       ],
@@ -927,7 +927,7 @@ export const projects: Project[] = [
       km: "ស្ថាបត្យកម្មវេទិកាបង្កើត កែសម្រួល និងចែករំលែកធៀបការឌីជីថលសម្រាប់កម្ពុជា តាមរយៈតំណ /w/{slug} និង QR code។ មានឯកសារបញ្ជាក់ MVP ដែលបានអនុម័ត រចនាសម្ព័ន្ធ PostgreSQL កិច្ចសន្យា REST API និងគម្រោងចាប់ផ្តើម Vue 3 + TypeScript។",
       ko: "/w/{slug} 링크와 QR 코드로 모바일 최적화 디지털 웨딩 청첩장을 만들고 공유하는 캄보디아 특화 멀티테넌트 플랫폼입니다. 승인된 MVP 명세서, PostgreSQL 초기 마이그레이션, REST API 설계, Vue 3·TypeScript 스타터를 갖추고 있습니다.",
     },
-    stack: ["Vue 3", "TypeScript", "Tailwind CSS", "Java", "Spring Boot", "PostgreSQL", "REST APIs"],
+    stack: ["Vue", "TypeScript", "Tailwind CSS", "Java", "Spring Boot", "PostgreSQL", "REST APIs"],
     highlights: [
       { en: "Live Visual Editor Spec", km: "ឯកសារ Live Visual Editor", ko: "실시간 비주얼 에디터 설계" },
       { en: "Open & Invite-Only RSVP", km: "RSVP បើកចំហ និងតាមតំណអញ្ជើញ", ko: "공개·초대 전용 RSVP" },
@@ -997,7 +997,7 @@ export const projects: Project[] = [
         },
       ],
       stackGroups: [
-        { title: { en: "Frontend Starter", km: "Frontend Starter", ko: "프론트엔드 스타터" }, items: ["Vue 3", "TypeScript", "Vite", "Pinia", "Tailwind CSS"] },
+        { title: { en: "Frontend Starter", km: "Frontend Starter", ko: "프론트엔드 스타터" }, items: ["Vue", "TypeScript", "Vite", "Pinia", "Tailwind CSS"] },
         { title: { en: "Backend Blueprint", km: "Backend Blueprint", ko: "백엔드 설계" }, items: ["Java", "Spring Boot", "Spring Security", "PostgreSQL", "Flyway", "REST APIs"] },
       ],
       mentors: [],

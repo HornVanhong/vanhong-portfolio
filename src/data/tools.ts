@@ -20,6 +20,8 @@ export const toolIcons: Record<string, string> = {
   "TypeScript": "/images/tools/typescript.webp",
   "React": "/images/tools/react.webp",
   "Next.js": "/images/tools/nextjs.webp",
+  "Vue": "/images/tools/vue.webp",
+  "Angular": "/images/tools/angular.webp",
   "Tailwind CSS": "/images/tools/tailwind.webp",
   "Flutter": "/images/tools/flutter.webp",
   "Java": "/images/tools/java.webp",
